@@ -159,7 +159,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Governo tem 300 IAs ativas e prepara 2 transacionais com Lula",
   "Como resolver problemas de consumo com IA",
   "Google libera IA da Pesquisa para acessar Drive, Carteira e Gemini",
   "24 prompts pr\u00e1ticos para usar o Meta AI",
@@ -188,7 +187,8 @@
   "Nvidia suspende envio de chips para 4 pa\u00edses da \u00c1sia por press\u00e3o dos EUA",
   "OpenAI processa Apple por roubo de segredos e bloqueio de fornecedores",
   "Como planejar refei\u00e7\u00f5es com IA",
-  "Recursos do Grok que quase ningu\u00e9m usa"
+  "Recursos do Grok que quase ningu\u00e9m usa",
+  "5 MCPs que todo usu\u00e1rio do Claude deveria instalar"
  ],
  "layout": "meio",
  "paleta": "rosa",
@@ -198,6 +198,7 @@
   "destaque": "#f472b6"
  },
  "voz_i": 0,
- "ferramenta_skills": "Copilot",
- "ferramenta_guia": "Gemini"
+ "ferramenta_skills": "Claude",
+ "ferramenta_guia": "Gemini",
+ "paleta_skills": "verde"
 }

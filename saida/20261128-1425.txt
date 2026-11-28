@@ -1,0 +1,9 @@
+5 MCPs que todo usuário do Claude deveria instalar
+
+O Claude agora aceita MCPs (Model Context Protocol), permitindo que ele se conecte a ferramentas externas. Transforme seu chat em um centro de produtividade real. Confira como instalar no GitHub oficial da Anthropic!
+
+Salve este post para usar depois.
+
+#ClaudeAI #MCP #Produtividade #InteligenciaArtificial #Anthropic
+
+skills

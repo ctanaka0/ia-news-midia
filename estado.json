@@ -67,7 +67,8 @@
   "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
   "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/11/28/data-centers-gigantes-invadem-bairros-residenciais-no-japao-e-provocam-revolta-de-moradores.ghtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -155,7 +156,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "TCU registra ganho de 50% a 60% na produtividade com IA desde 2016",
   "Oregon e Virg\u00ednia processam SpaceX por 1,8 mi de imagens sexualizadas por IA",
   "Canva lan\u00e7a bot\u00e3o para desativar IA generativa",
   "Governo tem 300 IAs ativas e prepara 2 transacionais com Lula",
@@ -184,9 +184,10 @@
   "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o",
   "5 agentes e recursos que todo usu\u00e1rio do Copilot deve ativar",
   "Crie sua GEMA Personalizada hoje",
-  "Nvidia suspende envio de chips para 4 pa\u00edses da \u00c1sia por press\u00e3o dos EUA"
+  "Nvidia suspende envio de chips para 4 pa\u00edses da \u00c1sia por press\u00e3o dos EUA",
+  "OpenAI processa Apple por roubo de segredos e bloqueio de fornecedores"
  ],
- "layout": "topo",
+ "layout": "meio",
  "paleta": "azul",
  "ferramenta": "Claude",
  "reel_estilo": {

@@ -65,7 +65,8 @@
   "https://olhardigital.com.br/2026/11/26/inteligencia-artificial/cidade-no-parana-quer-usar-ia-em-tudo-e-tera-apoio-da-nvidia/",
   "https://g1.globo.com/fato-ou-fake/noticia/2026/11/27/e-fake-video-de-baloes-de-dora-aventureira-e-agentes-do-ice-em-desfile-de-acao-de-gracas-de-nova-york-cena-foi-criada-com-ia.ghtml",
   "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
-  "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml"
+  "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/11/28/data-centers-gigantes-invadem-bairros-residenciais-no-japao-e-provocam-revolta-de-moradores.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -149,7 +150,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como montar card\u00e1pio semanal com IA",
   "24 prompts \u00fateis para Produtividade pessoal",
   "24 recursos escondidos para o Copilot",
   "A\u00e7\u00f5es da Nvidia disparam 31% com volta de Jensen Huang ao comando",
@@ -178,9 +178,10 @@
   "Como negociar conta de internet com IA",
   "OpenAI testa ChatGPT fazer liga\u00e7\u00f5es e ler SMS no Android via vers\u00e3o 1.2026.328",
   "Recursos do Claude que quase ningu\u00e9m usa",
-  "12,4% dos meninos criam deepfakes sexuais; escolas despreparadas"
+  "12,4% dos meninos criam deepfakes sexuais; escolas despreparadas",
+  "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o"
  ],
- "layout": "topo",
+ "layout": "faixa",
  "paleta": "azul",
  "ferramenta": "Claude",
  "reel_estilo": {

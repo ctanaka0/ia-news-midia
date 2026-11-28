@@ -161,7 +161,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Google libera IA da Pesquisa para acessar Drive, Carteira e Gemini",
   "24 prompts pr\u00e1ticos para usar o Meta AI",
   "Black Friday: 53% compram com IA; s\u00f3 15% lojas adaptam dados",
   "Atalhos do Copilot para usar todo dia",
@@ -190,10 +189,11 @@
   "Como planejar refei\u00e7\u00f5es com IA",
   "Recursos do Grok que quase ningu\u00e9m usa",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
-  "Crie seu ASSISTENTE de estudos com IA"
+  "Crie seu ASSISTENTE de estudos com IA",
+  "Como comparar 2 or\u00e7amentos com IA"
  ],
  "layout": "meio",
- "paleta": "rosa",
+ "paleta": "roxo",
  "ferramenta": "Grok",
  "reel_estilo": {
   "layout": "baixo",

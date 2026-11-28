@@ -160,7 +160,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como resolver problemas de consumo com IA",
   "Google libera IA da Pesquisa para acessar Drive, Carteira e Gemini",
   "24 prompts pr\u00e1ticos para usar o Meta AI",
   "Black Friday: 53% compram com IA; s\u00f3 15% lojas adaptam dados",
@@ -189,7 +188,8 @@
   "OpenAI processa Apple por roubo de segredos e bloqueio de fornecedores",
   "Como planejar refei\u00e7\u00f5es com IA",
   "Recursos do Grok que quase ningu\u00e9m usa",
-  "5 MCPs que todo usu\u00e1rio do Claude deveria instalar"
+  "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
+  "Crie seu ASSISTENTE de estudos com IA"
  ],
  "layout": "meio",
  "paleta": "rosa",
@@ -200,6 +200,6 @@
  },
  "voz_i": 0,
  "ferramenta_skills": "Claude",
- "ferramenta_guia": "Gemini",
+ "ferramenta_guia": "Meta AI",
  "paleta_skills": "verde"
 }

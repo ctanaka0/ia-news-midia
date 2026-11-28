@@ -152,7 +152,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "24 recursos escondidos para o Copilot",
   "A\u00e7\u00f5es da Nvidia disparam 31% com volta de Jensen Huang ao comando",
   "TCU registra ganho de 50% a 60% na produtividade com IA desde 2016",
   "Oregon e Virg\u00ednia processam SpaceX por 1,8 mi de imagens sexualizadas por IA",
@@ -181,7 +180,8 @@
   "Recursos do Claude que quase ningu\u00e9m usa",
   "12,4% dos meninos criam deepfakes sexuais; escolas despreparadas",
   "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o",
-  "5 agentes e recursos que todo usu\u00e1rio do Copilot deve ativar"
+  "5 agentes e recursos que todo usu\u00e1rio do Copilot deve ativar",
+  "Crie sua GEMA Personalizada hoje"
  ],
  "layout": "faixa",
  "paleta": "azul",
@@ -191,5 +191,6 @@
   "destaque": "#f472b6"
  },
  "voz_i": 0,
- "ferramenta_skills": "Copilot"
+ "ferramenta_skills": "Copilot",
+ "ferramenta_guia": "Gemini"
 }

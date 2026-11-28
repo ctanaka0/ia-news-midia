@@ -68,7 +68,8 @@
   "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/11/28/data-centers-gigantes-invadem-bairros-residenciais-no-japao-e-provocam-revolta-de-moradores.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -162,7 +163,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "24 prompts pr\u00e1ticos para usar o Meta AI",
   "Black Friday: 53% compram com IA; s\u00f3 15% lojas adaptam dados",
   "Atalhos do Copilot para usar todo dia",
   "C\u00e2mara aprova PL 5792/25 para auditar compras p\u00fablicas com IA",
@@ -191,9 +191,10 @@
   "Recursos do Grok que quase ningu\u00e9m usa",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
   "Crie seu ASSISTENTE de estudos com IA",
-  "Como comparar 2 or\u00e7amentos com IA"
+  "Como comparar 2 or\u00e7amentos com IA",
+  "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "roxo",
  "ferramenta": "Grok",
  "reel_estilo": {

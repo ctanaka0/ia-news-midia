@@ -151,7 +151,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "24 prompts \u00fateis para Produtividade pessoal",
   "24 recursos escondidos para o Copilot",
   "A\u00e7\u00f5es da Nvidia disparam 31% com volta de Jensen Huang ao comando",
   "TCU registra ganho de 50% a 60% na produtividade com IA desde 2016",
@@ -180,7 +179,8 @@
   "OpenAI testa ChatGPT fazer liga\u00e7\u00f5es e ler SMS no Android via vers\u00e3o 1.2026.328",
   "Recursos do Claude que quase ningu\u00e9m usa",
   "12,4% dos meninos criam deepfakes sexuais; escolas despreparadas",
-  "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o"
+  "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o",
+  "5 agentes e recursos que todo usu\u00e1rio do Copilot deve ativar"
  ],
  "layout": "faixa",
  "paleta": "azul",
@@ -189,5 +189,6 @@
   "layout": "baixo",
   "destaque": "#f472b6"
  },
- "voz_i": 0
+ "voz_i": 0,
+ "ferramenta_skills": "Copilot"
 }

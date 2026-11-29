@@ -70,7 +70,8 @@
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml",
   "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml",
+  "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -167,7 +168,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "C\u00e2mara aprova PL 5792/25 para auditar compras p\u00fablicas com IA",
   "Samsung tem produ\u00e7\u00e3o de mem\u00f3ria esgotada at\u00e9 2029",
   "Aguinaldo Ribeiro cobra prioridade do Governo para PL de IA e Redata",
   "Como virar \u00e1udios em tarefas com IA",
@@ -196,9 +196,10 @@
   "Como comparar 2 or\u00e7amentos com IA",
   "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500",
   "Ponha sua ROTINA de e-mails no autom\u00e1tico",
-  "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas"
+  "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas",
+  "Meta lan\u00e7a agente Muse no Reino Unido; Brasil sem data"
  ],
- "layout": "faixa",
+ "layout": "centro",
  "paleta": "roxo",
  "ferramenta": "Grok",
  "reel_estilo": {

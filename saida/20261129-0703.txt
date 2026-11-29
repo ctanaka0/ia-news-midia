@@ -1,0 +1,13 @@
+Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas
+
+EUA bloqueiam acesso chinês a computação em nuvem com chips Nvidia e fabricantes como OpenAI e Anthropic impedem destilação de modelos. Medida em vigor desde 19 de novembro exige licenças para volumes acima de 750 H100. GLM-5.5 de 3 trilhões de parâmetros planejado para novembro não saiu; lançamento pode ir para 1º tri de 2027. Empresa lançou GLM-5.4 derivado de modelo de 750 bilhões, com desempenho alegado de 2 a 3 trilhões.
+
+Fonte: Folha de S.Paulo
+Foto: G. Edward Johnson (CC BY 4.0), Wikimedia Commons
+Foto: Kurt Kaiser (CC0), Wikimedia Commons
+Foto: Steve Jurvetson from Los Altos, USA (CC BY 2.0), Wikimedia Commons
+Foto: United States Department of Commerce and (Public domain), Wikimedia Commons
+
+#InteligenciaArtificial #IA #China #EUA #Chips
+
+https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml

@@ -69,7 +69,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/11/28/data-centers-gigantes-invadem-bairros-residenciais-no-japao-e-provocam-revolta-de-moradores.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml",
   "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -165,7 +166,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Atalhos do Copilot para usar todo dia",
   "C\u00e2mara aprova PL 5792/25 para auditar compras p\u00fablicas com IA",
   "Samsung tem produ\u00e7\u00e3o de mem\u00f3ria esgotada at\u00e9 2029",
   "Aguinaldo Ribeiro cobra prioridade do Governo para PL de IA e Redata",
@@ -194,9 +194,10 @@
   "Crie seu ASSISTENTE de estudos com IA",
   "Como comparar 2 or\u00e7amentos com IA",
   "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500",
-  "Ponha sua ROTINA de e-mails no autom\u00e1tico"
+  "Ponha sua ROTINA de e-mails no autom\u00e1tico",
+  "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas"
  ],
- "layout": "centro",
+ "layout": "faixa",
  "paleta": "roxo",
  "ferramenta": "Grok",
  "reel_estilo": {

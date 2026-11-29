@@ -71,7 +71,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/11/27/open-ai-apple-ia-segredo-processo.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml",
-  "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml"
+  "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
+  "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -170,7 +171,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Aguinaldo Ribeiro cobra prioridade do Governo para PL de IA e Redata",
   "Como virar \u00e1udios em tarefas com IA",
   "Nova York pro\u00edbe por 5 anos brinquedos com chatbots de IA",
   "Pe\u00e7a assim ao Claude para ganhar tempo todo dia",
@@ -199,9 +199,10 @@
   "Ponha sua ROTINA de e-mails no autom\u00e1tico",
   "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas",
   "Meta lan\u00e7a agente Muse no Reino Unido; Brasil sem data",
-  "Como transformar \u00e1udio em tarefas com IA"
+  "Como transformar \u00e1udio em tarefas com IA",
+  "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas"
  ],
- "layout": "centro",
+ "layout": "base",
  "paleta": "verde",
  "ferramenta": "Grok",
  "reel_estilo": {

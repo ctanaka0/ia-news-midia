@@ -164,7 +164,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Black Friday: 53% compram com IA; s\u00f3 15% lojas adaptam dados",
   "Atalhos do Copilot para usar todo dia",
   "C\u00e2mara aprova PL 5792/25 para auditar compras p\u00fablicas com IA",
   "Samsung tem produ\u00e7\u00e3o de mem\u00f3ria esgotada at\u00e9 2029",
@@ -193,7 +192,8 @@
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
   "Crie seu ASSISTENTE de estudos com IA",
   "Como comparar 2 or\u00e7amentos com IA",
-  "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500"
+  "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500",
+  "Ponha sua ROTINA de e-mails no autom\u00e1tico"
  ],
  "layout": "centro",
  "paleta": "roxo",
@@ -204,6 +204,6 @@
  },
  "voz_i": 0,
  "ferramenta_skills": "Claude",
- "ferramenta_guia": "Meta AI",
+ "ferramenta_guia": "Copilot",
  "paleta_skills": "verde"
 }

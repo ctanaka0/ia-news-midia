@@ -74,7 +74,8 @@
   "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
   "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/para-a-ia-cidades-brasileiras-sao-feias-e-inseguras.shtml",
-  "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/"
+  "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/",
+  "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/ia-estaria-proxima-de-quebrar-criptografia-e-expor-dados-de-bancos-e-governos/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -177,7 +178,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Bancos dos EUA revisam \"bot\u00e3o de emerg\u00eancia\" para IA ap\u00f3s incidente da OpenAI",
   "IBM Unlock: 88% usam IA, mas s\u00f3 20% t\u00eam ROI",
   "Como virar reuni\u00e3o em ata e e-mail",
   "Google libera an\u00fancios em respostas de IA da Busca no Brasil",
@@ -206,9 +206,10 @@
   "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas",
   "StreetPulse: IA coloca 4 cidades brasileiras entre as mais feias e inseguras",
   "Atalhos do Gemini para ganhar tempo no dia",
-  "Erro no FaceWatch expulsa clientes inocentes no Reino Unido"
+  "Erro no FaceWatch expulsa clientes inocentes no Reino Unido",
+  "Scott Aaronson: IA pode ter quebrado criptografia de bancos e governos"
  ],
- "layout": "centro",
+ "layout": "meio",
  "paleta": "verde",
  "ferramenta": "Gemini",
  "reel_estilo": {

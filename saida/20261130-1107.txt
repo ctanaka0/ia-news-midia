@@ -1,0 +1,9 @@
+Scott Aaronson: IA pode ter quebrado criptografia de bancos e governos
+
+Scott Aaronson, cientista da computação teórica, afirma ter 'rumores bem atestados' de que laboratórios de IA avançaram em problemas matemáticos ligados à criptografia usada por bancos e governos. Se confirmado, transações bancárias, e-mails e dados de segurança nacional ficariam expostos, forçando atualização abrupta dos sistemas de segurança. Empresas de IA não confirmaram nada publicamente.
+
+Fonte: Olhar Digital
+
+#InteligenciaArtificial #Criptografia #SegurancaDigital #ScottAaronson #Bancos
+
+https://olhardigital.com.br/2026/11/28/inteligencia-artificial/ia-estaria-proxima-de-quebrar-criptografia-e-expor-dados-de-bancos-e-governos/

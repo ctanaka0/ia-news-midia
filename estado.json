@@ -73,7 +73,8 @@
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml",
   "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
   "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/para-a-ia-cidades-brasileiras-sao-feias-e-inseguras.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/para-a-ia-cidades-brasileiras-sao-feias-e-inseguras.shtml",
+  "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -175,7 +176,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Pe\u00e7a assim ao Claude para ganhar tempo todo dia",
   "Bancos dos EUA revisam \"bot\u00e3o de emerg\u00eancia\" para IA ap\u00f3s incidente da OpenAI",
   "IBM Unlock: 88% usam IA, mas s\u00f3 20% t\u00eam ROI",
   "Como virar reuni\u00e3o em ata e e-mail",
@@ -204,9 +204,10 @@
   "Como transformar \u00e1udio em tarefas com IA",
   "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas",
   "StreetPulse: IA coloca 4 cidades brasileiras entre as mais feias e inseguras",
-  "Atalhos do Gemini para ganhar tempo no dia"
+  "Atalhos do Gemini para ganhar tempo no dia",
+  "Erro no FaceWatch expulsa clientes inocentes no Reino Unido"
  ],
- "layout": "topo",
+ "layout": "centro",
  "paleta": "verde",
  "ferramenta": "Gemini",
  "reel_estilo": {

@@ -1,0 +1,10 @@
+Amazon lança pacote Office com IA nativa no AWS Quick para dezembro de 2026
+
+A Amazon anunciou o AWS Quick com Quick Docs, Sheets e Slides, ferramentas de escritório com IA agêntica nativa para competir com Microsoft 365 e Google Workspace. O Quick Docs entra em prévia em dezembro de 2026, já testado por 150 mil funcionários da Amazon; Sheets e Slides chegam em janeiro de 2027. A IA executa tarefas autônomas, como preencher planilhas e sugerir edições, integrada a dados da empresa.
+
+Fonte: Tecnoblog
+Foto: Charles J. Sharp (CC BY-SA 4.0), Wikimedia Commons
+
+#Amazon #AWS #InteligenciaArtificial #Escritorio #Tecnologia
+
+https://tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google/

@@ -182,7 +182,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Google libera an\u00fancios em respostas de IA da Busca no Brasil",
   "Atalhos do Gemini para usar todo dia",
   "Cidade Aruna fecha parceria com Nvidia para 1\u00ba empreendimento AI-Centric da Am\u00e9rica Latina",
   "V\u00eddeo de Dora perseguida por ICE no desfile da Macy's \u00e9 falso e feito por IA",
@@ -211,11 +210,12 @@
   "Erro no FaceWatch expulsa clientes inocentes no Reino Unido",
   "Scott Aaronson: IA pode ter quebrado criptografia de bancos e governos",
   "Como organizar sua reforma com IA",
-  "Ataques com IA disparam em outubro: Sygnia recusa clientes e Binance perde US$ 6 bi"
+  "Ataques com IA disparam em outubro: Sygnia recusa clientes e Binance perde US$ 6 bi",
+  "Recursos escondidos do Perplexity que ajudam"
  ],
  "layout": "base",
  "paleta": "rosa",
- "ferramenta": "Gemini",
+ "ferramenta": "Perplexity",
  "reel_estilo": {
   "layout": "baixo",
   "destaque": "#f472b6"

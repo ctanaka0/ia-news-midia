@@ -1,0 +1,10 @@
+IBM lança Granite Docling V2 grátis: IA converte PDF em Markdown e JSON
+
+A IBM lançou o Granite Docling V2, família de modelos open source (Apache 2.0) que converte PDFs em Markdown, HTML e JSON. Há versões de 2 bilhões de parâmetros para precisão em fórmulas e colunas, e 500 milhões para velocidade (18,5 páginas/segundo em GPU H100). Roda localmente sem limites de tokens.
+
+Fonte: Tecnoblog
+Foto: Mark Hillary (CC BY 2.0), Wikimedia Commons
+
+#IBM #IA #GraniteDocling #OpenSource #PDF
+
+https://tecnoblog.net/noticias/ibm-lanca-ia-gratuita-para-converter-pdfs-em-documentos-editaveis/

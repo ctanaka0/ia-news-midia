@@ -1,0 +1,12 @@
+Motiva lança plugin no ChatGPT com status de trens e metrôs em tempo real
+
+A Motiva, ex-CCR, lançou plugin gratuito para o ChatGPT que consulta em tempo real a situação de 17 operações de trens e metrôs em 8 estados, cobrindo 121 estações, além de 11 concessões rodoviárias com trânsito, obras e pedágios. A integração usa o Model Context Protocol (MCP) e dados oficiais da empresa. Basta digitar "@Motiva" na conversa. Não exige cadastro extra, CPF nem placa. Mostra horários, tarifas, acessibilidade, bicicletários e integrações entre estações.
+
+Fonte: Canaltech
+Foto: Thyrome (CC0), Wikimedia Commons
+Foto: Wilfredor (CC BY-SA 4.0), Wikimedia Commons
+Foto: Wilfredor (CC0), Wikimedia Commons
+
+#IA #ChatGPT #MobilidadeUrbana #TransportePúblico #TecnologiaBrasil
+
+https://canaltech.com.br/apps/plugin-no-chatgpt-mostra-status-em-tempo-real-de-trens-e-metros-no-brasil/

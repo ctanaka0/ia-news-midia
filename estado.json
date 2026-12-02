@@ -190,7 +190,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "OpenAI testa ChatGPT fazer liga\u00e7\u00f5es e ler SMS no Android via vers\u00e3o 1.2026.328",
   "Recursos do Claude que quase ningu\u00e9m usa",
   "12,4% dos meninos criam deepfakes sexuais; escolas despreparadas",
   "PAG e Empyrion: data centers de 31m e 51m incomodam moradores no Jap\u00e3o",
@@ -219,7 +218,8 @@
   "Motiva lan\u00e7a plugin no ChatGPT com status de trens e metr\u00f4s em tempo real",
   "Amazon lan\u00e7a pacote Office com IA nativa no AWS Quick para dezembro de 2026",
   "Como resumir contrato de aluguel com IA",
-  "IBM lan\u00e7a Granite Docling V2 gr\u00e1tis: IA converte PDF em Markdown e JSON"
+  "IBM lan\u00e7a Granite Docling V2 gr\u00e1tis: IA converte PDF em Markdown e JSON",
+  "5 extens\u00f5es que todo usu\u00e1rio do Gemini deveria instalar"
  ],
  "layout": "centro",
  "paleta": "azul",
@@ -229,7 +229,7 @@
   "destaque": "#f472b6"
  },
  "voz_i": 0,
- "ferramenta_skills": "Claude",
+ "ferramenta_skills": "Gemini",
  "ferramenta_guia": "Copilot",
- "paleta_skills": "verde"
+ "paleta_skills": "azul"
 }

@@ -83,7 +83,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/12/02/pais-processam-google-para-tirar-ia-gemini-de-ferramentas-educacionais-nos-eua.ghtml",
   "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/serasa-lanca-ia-que-recomenda-como-cobrar-dividas-de-clientes/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-condena-google-a-pagar-r-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia.shtml",
-  "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/"
+  "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+  "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -201,7 +202,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "OpenAI processa Apple por roubo de segredos e bloqueio de fornecedores",
   "Como planejar refei\u00e7\u00f5es com IA",
   "Recursos do Grok que quase ningu\u00e9m usa",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
@@ -230,9 +230,10 @@
   "Como planejar card\u00e1pio e compras com IA",
   "Justi\u00e7a condena Google a pagar R$ 2 mi por falsos m\u00e9dicos de IA no YouTube",
   "Prompts para o Claude analisar e escrever melhor",
-  "Gemini Tasks gratuito no Brasil para automatizar tarefas"
+  "Gemini Tasks gratuito no Brasil para automatizar tarefas",
+  "Meta lan\u00e7a Muse no Brasil: IA gr\u00e1tis envia e-mails e reserva viagens"
  ],
- "layout": "centro",
+ "layout": "faixa",
  "paleta": "ciano",
  "ferramenta": "Claude",
  "reel_estilo": {

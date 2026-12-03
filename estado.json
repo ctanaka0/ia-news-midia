@@ -84,7 +84,8 @@
   "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/serasa-lanca-ia-que-recomenda-como-cobrar-dividas-de-clientes/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/justica-condena-google-a-pagar-r-2-mi-por-manter-no-youtube-canais-de-falsos-medicos-criados-por-ia.shtml",
   "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
-  "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml"
+  "https://g1.globo.com/inovacao/noticia/2026/12/03/muse-ia-da-meta-que-pode-enviar-e-mails-e-reservar-viagens-por-voce-chega-ao-brasil.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -204,7 +205,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Recursos do Grok que quase ningu\u00e9m usa",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
   "Crie seu ASSISTENTE de estudos com IA",
   "Como comparar 2 or\u00e7amentos com IA",
@@ -233,9 +233,10 @@
   "Prompts para o Claude analisar e escrever melhor",
   "Gemini Tasks gratuito no Brasil para automatizar tarefas",
   "Meta lan\u00e7a Muse no Brasil: IA gr\u00e1tis envia e-mails e reserva viagens",
-  "Como virar \u00e1udio de reuni\u00e3o em ata"
+  "Como virar \u00e1udio de reuni\u00e3o em ata",
+  "Meta restringe alcance de posts de IA sem aviso no Instagram e Facebook"
  ],
- "layout": "faixa",
+ "layout": "base",
  "paleta": "roxo",
  "ferramenta": "Claude",
  "reel_estilo": {

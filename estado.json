@@ -211,7 +211,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "IA produz 1 em 4 artigos do NBER; JPE sobe taxa para US$ 500",
   "Ponha sua ROTINA de e-mails no autom\u00e1tico",
   "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas",
   "Meta lan\u00e7a agente Muse no Reino Unido; Brasil sem data",
@@ -240,10 +239,11 @@
   "Meta restringe alcance de posts de IA sem aviso no Instagram e Facebook",
   "Crie seu ASSISTENTE de Estudos com IA",
   "Pesquisadores brasileiros criam app que identifica Aedes aegypti pelo som das asas",
-  "Governo aplica R$ 195 mi em Centro Nacional de IA na Bahia"
+  "Governo aplica R$ 195 mi em Centro Nacional de IA na Bahia",
+  "Como escrever reclama\u00e7\u00e3o formal com IA"
  ],
  "layout": "topo",
- "paleta": "roxo",
+ "paleta": "rosa",
  "ferramenta": "Claude",
  "reel_estilo": {
   "layout": "baixo",

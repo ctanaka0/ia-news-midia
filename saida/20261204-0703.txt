@@ -1,0 +1,15 @@
+Pesquisadores brasileiros criam app que identifica Aedes aegypti pelo som das asas
+
+Cientistas do Instituto de Informática desenvolveram protótipo de aplicativo que usa IA para detectar o mosquito da dengue pelo som das asas, analisando gravações feitas pelo celular. A tecnologia processa o áudio captado pelo smartphone e estima a probabilidade de presença do Aedes aegypti no ambiente, sem necessidade de armadilhas ou equipamentos especiais.
+
+Fonte: Olhar Digital
+Foto: BrokenSphere (CC BY-SA 3.0), Wikimedia Commons
+Foto: Dr. Chinchu C. (CC BY-SA 3.0), Wikimedia Commons
+Foto: Fábio Rodrigues Pozzebom/AB (CC BY 3.0 br), Wikimedia Commons
+Foto: Pedro Chagas (CC BY-SA 4.0), Wikimedia Commons
+Foto: Unknown author Unknown author (CC BY-SA 4.0), Wikimedia Commons
+Foto: Wee Hong (CC BY-SA 4.0), Wikimedia Commons
+
+#Dengue #InteligenciaArtificial #SaudePublica #TecnologiaBrasileira #AedesAegypti
+
+https://olhardigital.com.br/2026/12/03/inteligencia-artificial/pesquisadores-brasileiros-criam-app-que-usa-ia-para-identificar-mosquito-da-dengue-pelo-som/

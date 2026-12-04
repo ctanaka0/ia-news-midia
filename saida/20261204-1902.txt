@@ -1,0 +1,10 @@
+CESAR e Petrobras ativam 1º TT-LoudBox RISC-V do Brasil no Recife
+
+O centro de inovação CESAR, com recursos da ANP via Petrobras, colocou em operação no Recife o primeiro servidor TT-LoudBox da Tenstorrent no país. A máquina traz quatro placas Wormhole n300s com 96 GB de memória e 2.560 núcleos RISC-V para processar dados sísmicos de óleo e gás, trocando simuladores por validação em hardware físico. A infraestrutura reduz dependência de chips fechados e apoiará pesquisas nacionais em IA para o Supercomputing 2026.
+
+Fonte: Canaltech
+Foto: Centro de Estudos e Sistemas Avançados d (Public domain), Wikimedia Commons
+
+#RISCV #CESAR #Petrobras #Tenstorrent #IAnoBrasil
+
+https://canaltech.com.br/hardware/arquitetura-aberta-risc-v-ganha-espaco-no-brasil-com-servidor-de-ia-no-recife/

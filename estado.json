@@ -89,7 +89,8 @@
   "https://olhardigital.com.br/2026/12/03/inteligencia-artificial/pesquisadores-brasileiros-criam-app-que-usa-ia-para-identificar-mosquito-da-dengue-pelo-som/",
   "https://convergenciadigital.com.br/inovacao/governo-investe-r-195-milhoes-em-centro-nacional-de-inteligencia-artificial-na-bahia/",
   "https://canaltech.com.br/hardware/arquitetura-aberta-risc-v-ganha-espaco-no-brasil-com-servidor-de-ia-no-recife/",
-  "https://canaltech.com.br/mercado/pl-das-big-techs-o-que-muda-de-verdade-para-lojas-de-apps-buscas-e-marketplaces-no-brasil/"
+  "https://canaltech.com.br/mercado/pl-das-big-techs-o-que-muda-de-verdade-para-lojas-de-apps-buscas-e-marketplaces-no-brasil/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/tec/2026/12/china-e-apontada-como-responsavel-por-invadir-com-ajuda-de-ia-sistemas-de-varias-agencias-dos-eua.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -217,7 +218,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como transformar \u00e1udio em tarefas com IA",
   "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas",
   "StreetPulse: IA coloca 4 cidades brasileiras entre as mais feias e inseguras",
   "Atalhos do Gemini para ganhar tempo no dia",
@@ -246,9 +246,10 @@
   "Como escrever reclama\u00e7\u00e3o formal com IA",
   "CESAR e Petrobras ativam 1\u00ba TT-LoudBox RISC-V do Brasil no Recife",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
-  "C\u00e2mara aprova PL das Big Techs; Cade ganha poder de fiscalizar apps e buscas"
+  "C\u00e2mara aprova PL das Big Techs; Cade ganha poder de fiscalizar apps e buscas",
+  "China usa IA para invadir sistemas da CIA e do FBI"
  ],
- "layout": "centro",
+ "layout": "topo",
  "paleta": "rosa",
  "ferramenta": "Claude",
  "reel_estilo": {

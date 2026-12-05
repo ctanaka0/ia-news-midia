@@ -219,7 +219,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas",
   "StreetPulse: IA coloca 4 cidades brasileiras entre as mais feias e inseguras",
   "Atalhos do Gemini para ganhar tempo no dia",
   "Erro no FaceWatch expulsa clientes inocentes no Reino Unido",
@@ -248,10 +247,11 @@
   "CESAR e Petrobras ativam 1\u00ba TT-LoudBox RISC-V do Brasil no Recife",
   "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
   "C\u00e2mara aprova PL das Big Techs; Cade ganha poder de fiscalizar apps e buscas",
-  "China usa IA para invadir sistemas da CIA e do FBI"
+  "China usa IA para invadir sistemas da CIA e do FBI",
+  "Como fazer an\u00fancio de venda com IA"
  ],
  "layout": "topo",
- "paleta": "rosa",
+ "paleta": "azul",
  "ferramenta": "Claude",
  "reel_estilo": {
   "layout": "baixo",

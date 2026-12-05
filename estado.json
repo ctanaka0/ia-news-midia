@@ -214,7 +214,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Regras dos EUA atrasam IA chinesa: Z.AI e Moonshot afetadas",
   "Meta lan\u00e7a agente Muse no Reino Unido; Brasil sem data",
   "Como transformar \u00e1udio em tarefas com IA",
   "SaferNet: 12,4% meninos criam deepfakes sexuais; 17 casos em escolas",
@@ -243,7 +242,8 @@
   "Pesquisadores brasileiros criam app que identifica Aedes aegypti pelo som das asas",
   "Governo aplica R$ 195 mi em Centro Nacional de IA na Bahia",
   "Como escrever reclama\u00e7\u00e3o formal com IA",
-  "CESAR e Petrobras ativam 1\u00ba TT-LoudBox RISC-V do Brasil no Recife"
+  "CESAR e Petrobras ativam 1\u00ba TT-LoudBox RISC-V do Brasil no Recife",
+  "5 MCPs que todo usu\u00e1rio do Claude deveria instalar"
  ],
  "layout": "faixa",
  "paleta": "rosa",
@@ -253,7 +253,7 @@
   "destaque": "#f472b6"
  },
  "voz_i": 0,
- "ferramenta_skills": "Gemini",
+ "ferramenta_skills": "Claude",
  "ferramenta_guia": "DeepSeek",
- "paleta_skills": "azul"
+ "paleta_skills": "roxo"
 }

@@ -1,0 +1,10 @@
+Anthropic e OpenAI acham falhas em criptografia clássica com IA; migração para 2027
+
+Pesquisadores da Anthropic e OpenAI descobriram, de forma independente, vulnerabilidades na criptografia clássica (RSA e curvas elípticas) usando inteligência artificial, o que antecipou a migração para padrões pós-quânticos para o 1º semestre de 2027. A NSA emitiu alerta urgente na quarta (2) e oito gigantes, como Google e Microsoft, apoiam a mudança. Governo, Petrobras e bancos usam essa criptografia; a atualização pode gerar US$ 50 bi às empresas, diz SemiAnalysis.
+
+Fonte: Folha de S.Paulo
+Foto: Department for Science, Innovation and T (CC BY 2.0), Wikimedia Commons
+
+#InteligenciaArtificial #Criptografia #Anthropic #OpenAI #SegurancaDigital
+
+https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-e-openai-confirmam-quebra-de-parte-da-criptografia-que-protege-a-internet.shtml

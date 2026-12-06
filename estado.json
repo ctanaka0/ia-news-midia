@@ -93,7 +93,8 @@
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/tec/2026/12/china-e-apontada-como-responsavel-por-invadir-com-ajuda-de-ia-sistemas-de-varias-agencias-dos-eua.shtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-e-openai-confirmam-quebra-de-parte-da-criptografia-que-protege-a-internet.shtml",
   "https://convergenciadigital.com.br/inovacao/ceia-e-mybrain-ai-investem-r-3-milhoes-em-plataforma-nacional-de-inteligencia-artificial/",
-  "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml"
+  "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -228,7 +229,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Ataques com IA disparam em outubro: Sygnia recusa clientes e Binance perde US$ 6 bi",
   "Recursos escondidos do Perplexity que ajudam",
   "Motiva lan\u00e7a plugin no ChatGPT com status de trens e metr\u00f4s em tempo real",
   "Amazon lan\u00e7a pacote Office com IA nativa no AWS Quick para dezembro de 2026",
@@ -257,9 +257,10 @@
   "Crie DASHBOARDS com Artifacts",
   "CEIA e MyBrain.ai investem R$ 3 mi em IA nacional",
   "iPhone e Samsung usam IA para atender liga\u00e7\u00f5es desconhecidas automaticamente",
-  "Como planejar refei\u00e7\u00f5es da semana com IA"
+  "Como planejar refei\u00e7\u00f5es da semana com IA",
+  "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides"
  ],
- "layout": "topo",
+ "layout": "meio",
  "paleta": "rosa",
  "ferramenta": "Claude",
  "reel_estilo": {

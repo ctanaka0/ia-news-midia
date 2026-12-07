@@ -235,7 +235,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como resumir contrato de aluguel com IA",
   "IBM lan\u00e7a Granite Docling V2 gr\u00e1tis: IA converte PDF em Markdown e JSON",
   "5 extens\u00f5es que todo usu\u00e1rio do Gemini deveria instalar",
   "Pais processam Google para remover IA Gemini de escolas",
@@ -264,10 +263,11 @@
   "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
   "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis",
   "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus",
-  "The Guardian cria 12 avatares IA e loja em 1 dia por R$ 742"
+  "The Guardian cria 12 avatares IA e loja em 1 dia por R$ 742",
+  "Como resumir contrato de aluguel com IA"
  ],
  "layout": "meio",
- "paleta": "rosa",
+ "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {
   "layout": "baixo",

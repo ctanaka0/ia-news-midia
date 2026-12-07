@@ -94,7 +94,8 @@
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-e-openai-confirmam-quebra-de-parte-da-criptografia-que-protege-a-internet.shtml",
   "https://convergenciadigital.com.br/inovacao/ceia-e-mybrain-ai-investem-r-3-milhoes-em-plataforma-nacional-de-inteligencia-artificial/",
   "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/07/meta-muse-e-chatgpt-dot-como-funcionam-as-ias-que-trabalham-por-voce.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -231,7 +232,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Motiva lan\u00e7a plugin no ChatGPT com status de trens e metr\u00f4s em tempo real",
   "Amazon lan\u00e7a pacote Office com IA nativa no AWS Quick para dezembro de 2026",
   "Como resumir contrato de aluguel com IA",
   "IBM lan\u00e7a Granite Docling V2 gr\u00e1tis: IA converte PDF em Markdown e JSON",
@@ -260,9 +260,10 @@
   "iPhone e Samsung usam IA para atender liga\u00e7\u00f5es desconhecidas automaticamente",
   "Como planejar refei\u00e7\u00f5es da semana com IA",
   "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
-  "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis"
+  "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis",
+  "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus"
  ],
- "layout": "meio",
+ "layout": "topo",
  "paleta": "rosa",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

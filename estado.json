@@ -230,7 +230,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Recursos escondidos do Perplexity que ajudam",
   "Motiva lan\u00e7a plugin no ChatGPT com status de trens e metr\u00f4s em tempo real",
   "Amazon lan\u00e7a pacote Office com IA nativa no AWS Quick para dezembro de 2026",
   "Como resumir contrato de aluguel com IA",
@@ -259,11 +258,12 @@
   "CEIA e MyBrain.ai investem R$ 3 mi em IA nacional",
   "iPhone e Samsung usam IA para atender liga\u00e7\u00f5es desconhecidas automaticamente",
   "Como planejar refei\u00e7\u00f5es da semana com IA",
-  "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides"
+  "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
+  "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis"
  ],
  "layout": "meio",
  "paleta": "rosa",
- "ferramenta": "Claude",
+ "ferramenta": "DeepSeek",
  "reel_estilo": {
   "layout": "baixo",
   "destaque": "#f472b6"

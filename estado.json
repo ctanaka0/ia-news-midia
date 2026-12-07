@@ -96,7 +96,8 @@
   "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/07/meta-muse-e-chatgpt-dot-como-funcionam-as-ias-que-trabalham-por-voce.ghtml",
-  "https://olhardigital.com.br/2026/12/07/medicina-e-saude/golpistas-usam-deepfakes-de-medicos-reais-para-vender-suplementos/"
+  "https://olhardigital.com.br/2026/12/07/medicina-e-saude/golpistas-usam-deepfakes-de-medicos-reais-para-vender-suplementos/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -236,7 +237,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "IBM lan\u00e7a Granite Docling V2 gr\u00e1tis: IA converte PDF em Markdown e JSON",
   "5 extens\u00f5es que todo usu\u00e1rio do Gemini deveria instalar",
   "Pais processam Google para remover IA Gemini de escolas",
   "Serasa lan\u00e7a IA para cobran\u00e7a; recuperou R$ 30 mi",
@@ -265,9 +265,10 @@
   "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis",
   "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus",
   "The Guardian cria 12 avatares IA e loja em 1 dia por R$ 742",
-  "Como resumir contrato de aluguel com IA"
+  "Como resumir contrato de aluguel com IA",
+  "Nvidia, OpenAI e Microsoft criam cons\u00f3rcio para interoperar agentes de IA"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

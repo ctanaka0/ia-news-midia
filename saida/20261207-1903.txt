@@ -1,0 +1,10 @@
+Nvidia, OpenAI e Microsoft criam consórcio para interoperar agentes de IA
+
+Nvidia, Microsoft e OpenAI anunciaram nesta segunda-feira (7) a formação de um consórcio com a Notion para permitir a troca de dados entre agentes de IA distintos. A iniciativa visa expandir suporte a padrões como MCP da Anthropic e Agent2Agent do Google, embora adesão não seja obrigatória para desenvolvedores usarem APIs.
+
+Fonte: Folha de S.Paulo
+Foto: Kevin McCarthy (CC BY 2.0), Wikimedia Commons
+
+#IA #InteligenciaArtificial #Nvidia #Microsoft #OpenAI
+
+https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.shtml

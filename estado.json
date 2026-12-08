@@ -99,7 +99,8 @@
   "https://olhardigital.com.br/2026/12/07/medicina-e-saude/golpistas-usam-deepfakes-de-medicos-reais-para-vender-suplementos/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.shtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/youtube-lanca-detector-de-vozes-geradas-por-ia-visando-proteger-direitos-de-artistas.shtml",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml",
+  "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -244,7 +245,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Justi\u00e7a condena Google a pagar R$ 2 mi por falsos m\u00e9dicos de IA no YouTube",
   "Prompts para o Claude analisar e escrever melhor",
   "Gemini Tasks gratuito no Brasil para automatizar tarefas",
   "Meta lan\u00e7a Muse no Brasil: IA gr\u00e1tis envia e-mails e reserva viagens",
@@ -273,9 +273,10 @@
   "Prompts para Aprender e dominar qualquer assunto",
   "YouTube lan\u00e7a Voice Likeness ID para detectar vozes de IA e proteger artistas",
   "New York Times processa SpaceX por copiar milh\u00f5es para treinar Grok",
-  "Como adaptar curr\u00edculo para vaga com IA"
+  "Como adaptar curr\u00edculo para vaga com IA",
+  "Deepfake no JN: IA clona voz de Renata para inventar plano de insetos do governo"
  ],
- "layout": "faixa",
+ "layout": "meio",
  "paleta": "verde",
  "ferramenta": "Claude",
  "reel_estilo": {

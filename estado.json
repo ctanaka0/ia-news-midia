@@ -238,7 +238,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "5 extens\u00f5es que todo usu\u00e1rio do Gemini deveria instalar",
   "Pais processam Google para remover IA Gemini de escolas",
   "Serasa lan\u00e7a IA para cobran\u00e7a; recuperou R$ 30 mi",
   "Como planejar card\u00e1pio e compras com IA",
@@ -267,11 +266,12 @@
   "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus",
   "The Guardian cria 12 avatares IA e loja em 1 dia por R$ 742",
   "Como resumir contrato de aluguel com IA",
-  "Nvidia, OpenAI e Microsoft criam cons\u00f3rcio para interoperar agentes de IA"
+  "Nvidia, OpenAI e Microsoft criam cons\u00f3rcio para interoperar agentes de IA",
+  "Prompts para Aprender e dominar qualquer assunto"
  ],
  "layout": "centro",
  "paleta": "azul",
- "ferramenta": "DeepSeek",
+ "ferramenta": "Claude",
  "reel_estilo": {
   "layout": "baixo",
   "destaque": "#f472b6"

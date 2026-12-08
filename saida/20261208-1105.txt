@@ -1,0 +1,10 @@
+New York Times processa SpaceX por copiar milhões para treinar Grok
+
+O jornal The New York Times entrou com ação judicial em tribunal federal de São Francisco na segunda-feira contra a SpaceX, empresa de Elon Musk, alegando uso indevido de milhões de artigos para treinar o chatbot Grok sem autorização. O processo pede bilhões de dólares em indenização, argumentando que o Grok reproduz textos palavra por palavra e desvia tráfego do jornal. A decisão pode definir regras para uso de conteúdo jornalístico por IAs no Brasil.
+
+Fonte: g1 Tecnologia
+Foto: Original: NASA Johnson Space Center Deri (Public domain), Wikimedia Commons
+
+#InteligenciaArtificial #DireitosAutorais #ElonMusk #SpaceX #NewYorkTimes
+
+https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml

@@ -243,7 +243,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como planejar card\u00e1pio e compras com IA",
   "Justi\u00e7a condena Google a pagar R$ 2 mi por falsos m\u00e9dicos de IA no YouTube",
   "Prompts para o Claude analisar e escrever melhor",
   "Gemini Tasks gratuito no Brasil para automatizar tarefas",
@@ -272,10 +271,11 @@
   "Nvidia, OpenAI e Microsoft criam cons\u00f3rcio para interoperar agentes de IA",
   "Prompts para Aprender e dominar qualquer assunto",
   "YouTube lan\u00e7a Voice Likeness ID para detectar vozes de IA e proteger artistas",
-  "New York Times processa SpaceX por copiar milh\u00f5es para treinar Grok"
+  "New York Times processa SpaceX por copiar milh\u00f5es para treinar Grok",
+  "Como adaptar curr\u00edculo para vaga com IA"
  ],
  "layout": "faixa",
- "paleta": "azul",
+ "paleta": "verde",
  "ferramenta": "Claude",
  "reel_estilo": {
   "layout": "baixo",

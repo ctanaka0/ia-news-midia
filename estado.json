@@ -102,7 +102,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml",
   "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-jornal-nacional-anunciou-que-governo-federal-vai-substituir-carne-por-inseto-video-foi-manipulado-com-ia.ghtml",
   "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/bbc-consegue-instrucoes-para-fabricar-bomba-usando-grok-e-gemini/",
-  "https://convergenciadigital.com.br/governo/governo-usa-ia-desenvolvida-pelo-iti-para-reforcar-qualidade-da-carteira-de-identidade-nacional/"
+  "https://convergenciadigital.com.br/governo/governo-usa-ia-desenvolvida-pelo-iti-para-reforcar-qualidade-da-carteira-de-identidade-nacional/",
+  "https://canaltech.com.br/inteligencia-artificial/chatgpt-testa-anuncios-com-chatbots-de-marcas-no-brasil/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -252,7 +253,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Meta restringe alcance de posts de IA sem aviso no Instagram e Facebook",
   "Crie seu ASSISTENTE de Estudos com IA",
   "Pesquisadores brasileiros criam app que identifica Aedes aegypti pelo som das asas",
   "Governo aplica R$ 195 mi em Centro Nacional de IA na Bahia",
@@ -281,9 +281,10 @@
   "5 extens\u00f5es que todo usu\u00e1rio de Gemini deveria instalar",
   "BBC fabrica bomba funcional com instru\u00e7\u00f5es do Grok e Gemini",
   "Governo usa IA do ITI na CIN: verifica\u00e7\u00e3o cai de 30 min para 5",
-  "Como organizar extrato em planilha com IA"
+  "Como organizar extrato em planilha com IA",
+  "OpenAI testa Agentes Patrocinados no ChatGPT no Brasil"
  ],
- "layout": "topo",
+ "layout": "base",
  "paleta": "azul",
  "ferramenta": "Claude",
  "reel_estilo": {

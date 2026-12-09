@@ -1,0 +1,10 @@
+Governo usa IA do ITI na CIN: verificação cai de 30 min para 5
+
+O ITI lançou a ferramenta Aval.IA.CIN, desenvolvida com a UnB, que usa visão computacional para auditar amostras físicas da Carteira de Identidade Nacional. O tempo de verificação de dimensões e elementos de segurança caiu de mais de 30 minutos para menos de cinco. Com 70 milhões de carteiras emitidas, a tecnologia padroniza o controle de qualidade em todo o país e protege dados ao rodar localmente.
+
+Fonte: Convergência Digital
+Foto: Supreme Headquarters Allied Expeditionar (CC BY-SA 4.0), Wikimedia Commons
+
+#CIN #IdentidadeNacional #ITI #InteligenciaArtificial #GovernoFederal
+
+https://convergenciadigital.com.br/governo/governo-usa-ia-desenvolvida-pelo-iti-para-reforcar-qualidade-da-carteira-de-identidade-nacional/

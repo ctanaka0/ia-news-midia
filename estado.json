@@ -107,7 +107,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
   "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/acesso-a-namorados-de-ia-por-menores-e-padroes-viciantes-serao-prioridade-no-eca-digital-diz-regulador.shtml",
-  "https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/"
+  "https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/",
+  "https://convergenciadigital.com.br/governo/agu-processou-348-bilhoes-de-tokens-para-inteligencia-artificial-no-mes-de-novembro/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -261,7 +262,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "5 MCPs que todo usu\u00e1rio do Claude deveria instalar",
   "C\u00e2mara aprova PL das Big Techs; Cade ganha poder de fiscalizar apps e buscas",
   "China usa IA para invadir sistemas da CIA e do FBI",
   "Como fazer an\u00fancio de venda com IA",
@@ -290,9 +290,10 @@
   "OpenAI revela consumo de \u00e1gua do ChatGPT",
   "Brasil tem 535 data centers mapeados",
   "ANPD vai regular IA para menores em 2 anos",
-  "O que os brasileiros mais buscam sobre IA no Google"
+  "O que os brasileiros mais buscam sobre IA no Google",
+  "AGU processou 348 bi tokens em novembro com 24 GPUs pr\u00f3prias"
  ],
- "layout": "faixa",
+ "layout": "meio",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

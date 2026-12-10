@@ -1,0 +1,9 @@
+AGU processou 348 bi tokens em novembro com 24 GPUs próprias
+
+A Advocacia-Geral da União processou 348 bilhões de tokens em novembro usando novo data center de R$ 176 milhões com 24 GPUs próprias. 44% do processamento ocorreu localmente, mas as máquinas operam em apenas metade da capacidade. A meta é atingir 100% no início de 2025, reduzindo dependência de nuvem.
+
+Fonte: Convergência Digital
+
+#AGU #InteligenciaArtificial #DataCenter #SoberaniaDigital #Brasil
+
+https://convergenciadigital.com.br/governo/agu-processou-348-bilhoes-de-tokens-para-inteligencia-artificial-no-mes-de-novembro/

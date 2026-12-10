@@ -1,0 +1,7 @@
+Transforme foto da geladeira em receitas e lista de compras com IA
+
+Tire uma foto do interior da sua geladeira. Envie para o Gemini ou ChatGPT com o pedido: "Olhe esta foto da minha geladeira e me dê três receitas fáceis para jantar com o que tenho, mais a lista do que preciso comprar". A IA identifica os ingredientes, propõe pratos possíveis e já separa o que falta comprar. Resolve o jantar e a feira de uma vez.
+
+#IAnoDiaADia #DicaDeIA #Gemini #ChatGPT #CozinhaPratica
+
+dica

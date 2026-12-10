@@ -263,7 +263,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "C\u00e2mara aprova PL das Big Techs; Cade ganha poder de fiscalizar apps e buscas",
   "China usa IA para invadir sistemas da CIA e do FBI",
   "Como fazer an\u00fancio de venda com IA",
   "Anthropic e OpenAI acham falhas em criptografia cl\u00e1ssica com IA; migra\u00e7\u00e3o para 2027",
@@ -292,9 +291,10 @@
   "Brasil tem 535 data centers mapeados",
   "ANPD vai regular IA para menores em 2 anos",
   "O que os brasileiros mais buscam sobre IA no Google",
-  "AGU processou 348 bi tokens em novembro com 24 GPUs pr\u00f3prias"
+  "AGU processou 348 bi tokens em novembro com 24 GPUs pr\u00f3prias",
+  "Transforme foto da geladeira em receitas e lista de compras com IA"
  ],
- "layout": "meio",
+ "layout": "base",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

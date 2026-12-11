@@ -111,7 +111,8 @@
   "https://convergenciadigital.com.br/governo/agu-processou-348-bilhoes-de-tokens-para-inteligencia-artificial-no-mes-de-novembro/",
   "https://tecnoblog.net/noticias/nubank-cliente-podera-usar-ia-para-gerenciar-conta/",
   "https://convergenciadigital.com.br/inovacao/meetkai-brasil-parceira-do-serpro-na-ia-soberana-abre-centro-de-pd-em-sao-jose-dos-campos/",
-  "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/"
+  "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
+  "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/chatgpt-podera-bloquear-conversas-e-suspender-contas-por-violencia/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -269,7 +270,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "CEIA e MyBrain.ai investem R$ 3 mi em IA nacional",
   "iPhone e Samsung usam IA para atender liga\u00e7\u00f5es desconhecidas automaticamente",
   "Como planejar refei\u00e7\u00f5es da semana com IA",
   "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
@@ -298,9 +298,10 @@
   "Nubank permitir\u00e1 agentes de IA em 2027",
   "MeetKai abre centro de IA soberana",
   "S\u00f3 1 em 10 usa IA contra hackers",
-  "Monte o ASSISTENTE de estudos ideal"
+  "Monte o ASSISTENTE de estudos ideal",
+  "ChatGPT bloqueia conversas e suspende contas por viol\u00eancia; mensagens de risco caem 43%"
  ],
- "layout": "base",
+ "layout": "centro",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

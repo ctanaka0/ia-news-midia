@@ -1,0 +1,7 @@
+Escreva reclamação formal para Procon ou empresa aérea com IA
+
+Precisa reclamar direitos (voo, produto, serviço) mas não sabe o termo jurídico? A IA redige a carta formal citando artigos do CDC. Prompt: "Escreva reclamação formal para a [empresa] sobre [problema]. Cite CDC artigos 14 e 740, exija [reembolso/troca/indenização]. Tom firme e juridicamente embasado". Ajuste os dados, envie e guarde o protocolo.
+
+#direitodoconsumidor #procon #viajemsemestresse #chatgptbrasil #dicaquiafunciona
+
+dica

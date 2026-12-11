@@ -273,7 +273,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como planejar refei\u00e7\u00f5es da semana com IA",
   "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
   "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis",
   "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus",
@@ -302,9 +301,10 @@
   "S\u00f3 1 em 10 usa IA contra hackers",
   "Monte o ASSISTENTE de estudos ideal",
   "ChatGPT bloqueia conversas e suspende contas por viol\u00eancia; mensagens de risco caem 43%",
-  "C\u00e2mara aprova taxa\u00e7\u00e3o de 5% sobre receita de big techs; regula\u00e7\u00e3o de concorr\u00eancia vai ao Senado"
+  "C\u00e2mara aprova taxa\u00e7\u00e3o de 5% sobre receita de big techs; regula\u00e7\u00e3o de concorr\u00eancia vai ao Senado",
+  "Escreva reclama\u00e7\u00e3o formal para Procon ou empresa a\u00e9rea com IA"
  ],
- "layout": "base",
+ "layout": "centro",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

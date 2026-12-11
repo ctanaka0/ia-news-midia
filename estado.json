@@ -113,7 +113,10 @@
   "https://convergenciadigital.com.br/inovacao/meetkai-brasil-parceira-do-serpro-na-ia-soberana-abre-centro-de-pd-em-sao-jose-dos-campos/",
   "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/ia-fortalece-hackers-mas-so-1-em-cada-10-empresas-a-usa-na-defesa/",
   "https://olhardigital.com.br/2026/12/10/inteligencia-artificial/chatgpt-podera-bloquear-conversas-e-suspender-contas-por-violencia/",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+  "https://canaltech.com.br/apps/inss-comeca-a-testar-ia-generativa-na-assistente-virtual-do-meu-inss/",
+  "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/",
+  "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -274,9 +277,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "China prop\u00f5e regras para evitar apaixonamento por rob\u00f4s humanoides",
-  "Pe\u00e7a assim ao DeepSeek e resolva tarefas dif\u00edceis",
-  "Meta lan\u00e7a Muse no Brasil; OpenAI libera Dot no Plus",
   "The Guardian cria 12 avatares IA e loja em 1 dia por R$ 742",
   "Como resumir contrato de aluguel com IA",
   "Nvidia, OpenAI e Microsoft criam cons\u00f3rcio para interoperar agentes de IA",
@@ -303,7 +303,10 @@
   "Monte o ASSISTENTE de estudos ideal",
   "ChatGPT bloqueia conversas e suspende contas por viol\u00eancia; mensagens de risco caem 43%",
   "C\u00e2mara aprova taxa\u00e7\u00e3o de 5% sobre receita de big techs; regula\u00e7\u00e3o de concorr\u00eancia vai ao Senado",
-  "Escreva reclama\u00e7\u00e3o formal para Procon ou empresa a\u00e9rea com IA"
+  "Escreva reclama\u00e7\u00e3o formal para Procon ou empresa a\u00e9rea com IA",
+  "INSS testa IA generativa na assistente Hel\u00f4 para 70 mil",
+  "Meta expande Muse no WhatsApp e barra IA rivais",
+  "IA Claude ajuda a descobrir candidato a planeta an\u00e3o"
  ],
  "layout": "centro",
  "paleta": "azul",

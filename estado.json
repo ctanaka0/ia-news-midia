@@ -268,7 +268,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Crie DASHBOARDS com Artifacts",
   "CEIA e MyBrain.ai investem R$ 3 mi em IA nacional",
   "iPhone e Samsung usam IA para atender liga\u00e7\u00f5es desconhecidas automaticamente",
   "Como planejar refei\u00e7\u00f5es da semana com IA",
@@ -297,7 +296,8 @@
   "Transforme foto da geladeira em receitas e lista de compras com IA",
   "Nubank permitir\u00e1 agentes de IA em 2027",
   "MeetKai abre centro de IA soberana",
-  "S\u00f3 1 em 10 usa IA contra hackers"
+  "S\u00f3 1 em 10 usa IA contra hackers",
+  "Monte o ASSISTENTE de estudos ideal"
  ],
  "layout": "base",
  "paleta": "azul",
@@ -308,6 +308,6 @@
  },
  "voz_i": 0,
  "ferramenta_skills": "Gemini",
- "ferramenta_guia": "Claude",
+ "ferramenta_guia": "Gemini",
  "paleta_skills": "ciano"
 }

@@ -118,7 +118,10 @@
   "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/meta-amplia-muse-no-whatsapp-enquanto-bloqueia-agentes-de-ia-rivais/",
   "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
   "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
-  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
+  "https://canaltech.com.br/apps/one-ui-95-pode-levar-um-dos-principais-recursos-de-ia-da-samsung-ao-whatsapp/",
+  "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/investidor-da-anthropic-diz-que-laboratorios-de-ia-estao-caminhando-para-o-abismo.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -284,9 +287,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "YouTube lan\u00e7a Voice Likeness ID para detectar vozes de IA e proteger artistas",
-  "New York Times processa SpaceX por copiar milh\u00f5es para treinar Grok",
-  "Como adaptar curr\u00edculo para vaga com IA",
   "Deepfake no JN: IA clona voz de Renata para inventar plano de insetos do governo",
   "5 extens\u00f5es que todo usu\u00e1rio de Gemini deveria instalar",
   "BBC fabrica bomba funcional com instru\u00e7\u00f5es do Grok e Gemini",
@@ -313,7 +313,10 @@
   "5 MCPs que todo usu\u00e1rio de Claude deveria instalar",
   "OpenAI revela gasto de \u00e1gua e energia por pergunta no ChatGPT",
   "Wes Moore declara emerg\u00eancia em Maryland ap\u00f3s ciberataques com IA; 12 estados afetados",
-  "Simule negocia\u00e7\u00e3o de sal\u00e1rio antes da reuni\u00e3o com IA"
+  "Simule negocia\u00e7\u00e3o de sal\u00e1rio antes da reuni\u00e3o com IA",
+  "One UI 9.5 leva grava\u00e7\u00e3o e IA ao WhatsApp e Telegram",
+  "OpenAI publica solu\u00e7\u00f5es para 12 problemas matem\u00e1ticos dif\u00edce",
+  "Investidor da Anthropic alerta: labs correm para abismo"
  ],
  "layout": "base",
  "paleta": "azul",

@@ -1,0 +1,9 @@
+5 MCPs que todo usuário de Claude deveria instalar
+
+MCPs (Model Context Protocol) transformam o Claude Desktop em um agente que age nos seus arquivos, código e na web. Instale via Smithery ou config JSON em minutos.
+
+Salve este post para usar depois.
+
+#ClaudeAI #MCP #InteligenciaArtificial #Produtividade #Automacao
+
+skills

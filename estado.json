@@ -283,7 +283,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Prompts para Aprender e dominar qualquer assunto",
   "YouTube lan\u00e7a Voice Likeness ID para detectar vozes de IA e proteger artistas",
   "New York Times processa SpaceX por copiar milh\u00f5es para treinar Grok",
   "Como adaptar curr\u00edculo para vaga com IA",
@@ -312,9 +311,10 @@
   "IA Claude ajuda a descobrir candidato a planeta an\u00e3o",
   "5 MCPs que todo usu\u00e1rio de Claude deveria instalar",
   "OpenAI revela gasto de \u00e1gua e energia por pergunta no ChatGPT",
-  "Wes Moore declara emerg\u00eancia em Maryland ap\u00f3s ciberataques com IA; 12 estados afetados"
+  "Wes Moore declara emerg\u00eancia em Maryland ap\u00f3s ciberataques com IA; 12 estados afetados",
+  "Simule negocia\u00e7\u00e3o de sal\u00e1rio antes da reuni\u00e3o com IA"
  ],
- "layout": "faixa",
+ "layout": "base",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

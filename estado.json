@@ -121,7 +121,8 @@
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
   "https://canaltech.com.br/apps/one-ui-95-pode-levar-um-dos-principais-recursos-de-ia-da-samsung-ao-whatsapp/",
   "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/investidor-da-anthropic-diz-que-laboratorios-de-ia-estao-caminhando-para-o-abismo.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/investidor-da-anthropic-diz-que-laboratorios-de-ia-estao-caminhando-para-o-abismo.shtml",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/megaprojetos-de-data-center-enfrentam-resistencia-pelo-pais-diante-de-vacuo-sobre-licenciamento.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -289,7 +290,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "5 extens\u00f5es que todo usu\u00e1rio de Gemini deveria instalar",
   "BBC fabrica bomba funcional com instru\u00e7\u00f5es do Grok e Gemini",
   "Governo usa IA do ITI na CIN: verifica\u00e7\u00e3o cai de 30 min para 5",
   "Como organizar extrato em planilha com IA",
@@ -318,9 +318,10 @@
   "One UI 9.5 leva grava\u00e7\u00e3o e IA ao WhatsApp e Telegram",
   "OpenAI publica solu\u00e7\u00f5es para 12 problemas matem\u00e1ticos dif\u00edce",
   "Investidor da Anthropic alerta: labs correm para abismo",
-  "Transforme FOTOS em planilhas prontas"
+  "Transforme FOTOS em planilhas prontas",
+  "Megaprojetos de data center para IA travam por licenciamento; MP investiga 5"
  ],
- "layout": "base",
+ "layout": "faixa",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

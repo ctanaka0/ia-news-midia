@@ -1,0 +1,7 @@
+Extraia dados de notas fiscais em PDF para planilha com IA
+
+Junte os PDFs das notas fiscais. Anexe no chat (ChatGPT Plus, Gemini ou Claude) e use o prompt: 'Extraia CNPJ, data, valor total e descrição destes PDFs e gere uma tabela CSV'. A IA lê tudo, estrutura os dados e entrega o arquivo pronto para abrir no Excel ou Google Planilhas.
+
+#produtividade #IAnoTrabalho #ChatGPT #Gemini #DicaDeIA
+
+dica

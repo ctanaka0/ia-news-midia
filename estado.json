@@ -293,7 +293,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Governo usa IA do ITI na CIN: verifica\u00e7\u00e3o cai de 30 min para 5",
   "Como organizar extrato em planilha com IA",
   "OpenAI testa Agentes Patrocinados no ChatGPT no Brasil",
   "Recursos ocultos DeepSeek que poupam seu tempo hoje",
@@ -322,9 +321,10 @@
   "Investidor da Anthropic alerta: labs correm para abismo",
   "Transforme FOTOS em planilhas prontas",
   "Megaprojetos de data center para IA travam por licenciamento; MP investiga 5",
-  "Pre\u00e7os de computadores disparam 13% na zona do euro com boom de IA"
+  "Pre\u00e7os de computadores disparam 13% na zona do euro com boom de IA",
+  "Extraia dados de notas fiscais em PDF para planilha com IA"
  ],
- "layout": "topo",
+ "layout": "faixa",
  "paleta": "azul",
  "ferramenta": "DeepSeek",
  "reel_estilo": {

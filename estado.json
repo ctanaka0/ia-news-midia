@@ -123,7 +123,10 @@
   "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/investidor-da-anthropic-diz-que-laboratorios-de-ia-estao-caminhando-para-o-abismo.shtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/megaprojetos-de-data-center-enfrentam-resistencia-pelo-pais-diante-de-vacuo-sobre-licenciamento.shtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-impulsiona-alta-recorde-nos-precos-de-computadores.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-impulsiona-alta-recorde-nos-precos-de-computadores.shtml",
+  "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
+  "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
+  "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -294,9 +297,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como organizar extrato em planilha com IA",
-  "OpenAI testa Agentes Patrocinados no ChatGPT no Brasil",
-  "Recursos ocultos DeepSeek que poupam seu tempo hoje",
   "OpenAI revela consumo de \u00e1gua do ChatGPT",
   "Brasil tem 535 data centers mapeados",
   "ANPD vai regular IA para menores em 2 anos",
@@ -323,7 +323,10 @@
   "Transforme FOTOS em planilhas prontas",
   "Megaprojetos de data center para IA travam por licenciamento; MP investiga 5",
   "Pre\u00e7os de computadores disparam 13% na zona do euro com boom de IA",
-  "Extraia dados de notas fiscais em PDF para planilha com IA"
+  "Extraia dados de notas fiscais em PDF para planilha com IA",
+  "MiniMax restringe IA M4 por risco criptogr\u00e1fico",
+  "NPUs invadem processadores, webcams e fones de ouvido",
+  "Coreia do Norte rouba US$ 3,6 bi em 20 minutos"
  ],
  "layout": "faixa",
  "paleta": "azul",

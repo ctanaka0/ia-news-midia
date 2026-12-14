@@ -1,0 +1,9 @@
+OpenAI lança GPT-6.3 Astra, que entende áudio e vídeo nativamente
+
+A OpenAI lançou na sexta (11) o GPT-6.3 Astra, que entende áudio e vídeo nativamente. Ele está liberado para assinantes Plus, Pro, Business, Enterprise e Edu, e para desenvolvedores na API, com velocidade 25% maior. Usuários Free e Go ficaram de fora, e o modelo não aparece nas conversas comuns do ChatGPT.
+
+Fonte: Canaltech
+
+#OpenAI #GPT63Astra #InteligenciaArtificial #ChatGPT #IA
+
+https://canaltech.com.br/inteligencia-artificial/o-que-muda-no-gpt-63-astra-confira-novidades/

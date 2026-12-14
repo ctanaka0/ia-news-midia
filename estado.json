@@ -127,7 +127,8 @@
   "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
   "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
   "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/dividas-com-chips-de-ia-como-garantia-superam-us-200-bilhoes.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/dividas-com-chips-de-ia-como-garantia-superam-us-200-bilhoes.shtml",
+  "https://canaltech.com.br/inteligencia-artificial/o-que-muda-no-gpt-63-astra-confira-novidades/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -301,7 +302,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "ANPD vai regular IA para menores em 2 anos",
   "O que os brasileiros mais buscam sobre IA no Google",
   "AGU processou 348 bi tokens em novembro com 24 GPUs pr\u00f3prias",
   "Transforme foto da geladeira em receitas e lista de compras com IA",
@@ -330,9 +330,10 @@
   "NPUs invadem processadores, webcams e fones de ouvido",
   "Coreia do Norte rouba US$ 3,6 bi em 20 minutos",
   "Recursos do Copilot que voc\u00ea n\u00e3o usa ainda",
-  "D\u00edvidas com chips de IA passam de US$ 200 bi, diz FT"
+  "D\u00edvidas com chips de IA passam de US$ 200 bi, diz FT",
+  "OpenAI lan\u00e7a GPT-6.3 Astra, que entende \u00e1udio e v\u00eddeo nativamente"
  ],
- "layout": "base",
+ "layout": "meio",
  "paleta": "azul",
  "ferramenta": "Copilot",
  "reel_estilo": {

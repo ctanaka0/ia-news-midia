@@ -298,7 +298,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "OpenAI revela consumo de \u00e1gua do ChatGPT",
   "Brasil tem 535 data centers mapeados",
   "ANPD vai regular IA para menores em 2 anos",
   "O que os brasileiros mais buscam sobre IA no Google",
@@ -327,11 +326,12 @@
   "Extraia dados de notas fiscais em PDF para planilha com IA",
   "MiniMax restringe IA M4 por risco criptogr\u00e1fico",
   "NPUs invadem processadores, webcams e fones de ouvido",
-  "Coreia do Norte rouba US$ 3,6 bi em 20 minutos"
+  "Coreia do Norte rouba US$ 3,6 bi em 20 minutos",
+  "Recursos do Copilot que voc\u00ea n\u00e3o usa ainda"
  ],
  "layout": "faixa",
  "paleta": "azul",
- "ferramenta": "DeepSeek",
+ "ferramenta": "Copilot",
  "reel_estilo": {
   "layout": "baixo",
   "destaque": "#f472b6"

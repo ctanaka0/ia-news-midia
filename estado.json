@@ -133,7 +133,10 @@
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/governo-investe-r-1206-milhoes-em-centro-de-pesquisa-em-ia-no-recife.shtml",
   "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
   "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp/",
-  "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial/"
+  "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial/",
+  "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-acelera-ataques-de-hackers-contra-empresas-e-governos.shtml",
+  "https://convergenciadigital.com.br/governo/governo-enquadra-compra-de-ia-como-bens-e-servicos-comuns-de-tic-para-permitir-o-pregao-eletronico/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -314,9 +317,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "C\u00e2mara aprova taxa\u00e7\u00e3o de 5% sobre receita de big techs; regula\u00e7\u00e3o de concorr\u00eancia vai ao Senado",
-  "Escreva reclama\u00e7\u00e3o formal para Procon ou empresa a\u00e9rea com IA",
-  "INSS testa IA generativa na assistente Hel\u00f4 para 70 mil",
   "Meta expande Muse no WhatsApp e barra IA rivais",
   "IA Claude ajuda a descobrir candidato a planeta an\u00e3o",
   "5 MCPs que todo usu\u00e1rio de Claude deveria instalar",
@@ -343,7 +343,10 @@
   "Como escrever e-mail de reclama\u00e7\u00e3o com IA",
   "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
   "C\u00e2mara vota PL 2.338/2023 de IA entre ter\u00e7a (15) e quarta (16)",
-  "Monte o card\u00e1pio da semana fotografando a geladeira com IA"
+  "Monte o card\u00e1pio da semana fotografando a geladeira com IA",
+  "BTG Pactual libera agentes de IA para consultar finan\u00e7as",
+  "IA automatiza ataques hackers e aumenta invas\u00f5es em 50%",
+  "Governo facilita compra de IA com preg\u00e3o eletr\u00f4nico"
  ],
  "layout": "meio",
  "paleta": "roxo",

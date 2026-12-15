@@ -131,7 +131,8 @@
   "https://canaltech.com.br/inteligencia-artificial/o-que-muda-no-gpt-63-astra-confira-novidades/",
   "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/governo-investe-r-1206-milhoes-em-centro-de-pesquisa-em-ia-no-recife.shtml",
-  "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/"
+  "https://tecnoblog.net/noticias/meta-planejou-destruir-milhoes-de-livros-para-treinar-ia/",
+  "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -309,7 +310,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "S\u00f3 1 em 10 usa IA contra hackers",
   "Monte o ASSISTENTE de estudos ideal",
   "ChatGPT bloqueia conversas e suspende contas por viol\u00eancia; mensagens de risco caem 43%",
   "C\u00e2mara aprova taxa\u00e7\u00e3o de 5% sobre receita de big techs; regula\u00e7\u00e3o de concorr\u00eancia vai ao Senado",
@@ -338,9 +338,10 @@
   "Google lan\u00e7a agente Gemini; Brasil fica fora do lan\u00e7amento i",
   "Governo investe R$ 120,6 milh\u00f5es em instituto de IA no Recif",
   "Meta planejou destruir 20 milh\u00f5es de livros para treinar IA",
-  "Como escrever e-mail de reclama\u00e7\u00e3o com IA"
+  "Como escrever e-mail de reclama\u00e7\u00e3o com IA",
+  "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp"
  ],
- "layout": "faixa",
+ "layout": "base",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

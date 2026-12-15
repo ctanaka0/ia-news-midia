@@ -308,7 +308,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "MeetKai abre centro de IA soberana",
   "S\u00f3 1 em 10 usa IA contra hackers",
   "Monte o ASSISTENTE de estudos ideal",
   "ChatGPT bloqueia conversas e suspende contas por viol\u00eancia; mensagens de risco caem 43%",
@@ -337,10 +336,11 @@
   "Transforme \u00e1udios de reuni\u00e3o em tarefas claras usando IA",
   "Google lan\u00e7a agente Gemini; Brasil fica fora do lan\u00e7amento i",
   "Governo investe R$ 120,6 milh\u00f5es em instituto de IA no Recif",
-  "Meta planejou destruir 20 milh\u00f5es de livros para treinar IA"
+  "Meta planejou destruir 20 milh\u00f5es de livros para treinar IA",
+  "Como escrever e-mail de reclama\u00e7\u00e3o com IA"
  ],
  "layout": "faixa",
- "paleta": "azul",
+ "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {
   "layout": "baixo",

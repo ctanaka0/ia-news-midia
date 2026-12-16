@@ -323,7 +323,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "OpenAI revela gasto de \u00e1gua e energia por pergunta no ChatGPT",
   "Wes Moore declara emerg\u00eancia em Maryland ap\u00f3s ciberataques com IA; 12 estados afetados",
   "Simule negocia\u00e7\u00e3o de sal\u00e1rio antes da reuni\u00e3o com IA",
   "One UI 9.5 leva grava\u00e7\u00e3o e IA ao WhatsApp e Telegram",
@@ -352,9 +351,10 @@
   "Governo facilita compra de IA com preg\u00e3o eletr\u00f4nico",
   "5 plugins que todo usu\u00e1rio do Copilot deveria instalar",
   "Biblioteca Nacional licencia acervo para Abin criar IA brasileira",
-  "Gemini chega \u00e0s caixinhas do Google no Brasil e entende portugu\u00eas"
+  "Gemini chega \u00e0s caixinhas do Google no Brasil e entende portugu\u00eas",
+  "Simule sua negocia\u00e7\u00e3o de sal\u00e1rio com IA antes da reuni\u00e3o"
  ],
- "layout": "faixa",
+ "layout": "centro",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

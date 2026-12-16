@@ -136,7 +136,8 @@
   "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial/",
   "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-acelera-ataques-de-hackers-contra-empresas-e-governos.shtml",
-  "https://convergenciadigital.com.br/governo/governo-enquadra-compra-de-ia-como-bens-e-servicos-comuns-de-tic-para-permitir-o-pregao-eletronico/"
+  "https://convergenciadigital.com.br/governo/governo-enquadra-compra-de-ia-como-bens-e-servicos-comuns-de-tic-para-permitir-o-pregao-eletronico/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/biblioteca-nacional-licencia-10-milhoes-de-documentos-e-livros-para-criacao-de-ia-brasileira.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -319,7 +320,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "IA Claude ajuda a descobrir candidato a planeta an\u00e3o",
   "5 MCPs que todo usu\u00e1rio de Claude deveria instalar",
   "OpenAI revela gasto de \u00e1gua e energia por pergunta no ChatGPT",
   "Wes Moore declara emerg\u00eancia em Maryland ap\u00f3s ciberataques com IA; 12 estados afetados",
@@ -348,9 +348,10 @@
   "BTG Pactual libera agentes de IA para consultar finan\u00e7as",
   "IA automatiza ataques hackers e aumenta invas\u00f5es em 50%",
   "Governo facilita compra de IA com preg\u00e3o eletr\u00f4nico",
-  "5 plugins que todo usu\u00e1rio do Copilot deveria instalar"
+  "5 plugins que todo usu\u00e1rio do Copilot deveria instalar",
+  "Biblioteca Nacional licencia acervo para Abin criar IA brasileira"
  ],
- "layout": "meio",
+ "layout": "base",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

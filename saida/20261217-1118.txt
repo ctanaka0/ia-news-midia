@@ -1,0 +1,9 @@
+ChatGPT agora controla o computador com o Skydive, da OpenAI
+
+A OpenAI lançou o Skydive, que permite ao ChatGPT controlar o computador por voz ou texto. Segundo a empresa, a ferramenta responde 17 vezes mais rápido que o recurso anterior, e no teste OSWorld 2.1 o tempo médio caiu de cerca de 11 minutos para dois. Para funcionar, ele precisa acessar a tela e o microfone, e a OpenAI admite que pode salvar uma transcrição das interações.
+
+Fonte: Olhar Digital
+
+#OpenAI #ChatGPT #InteligenciaArtificial #Skydive #Tecnologia
+
+https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/

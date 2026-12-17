@@ -141,7 +141,8 @@
   "https://tecnoblog.net/noticias/gemini-comeca-a-chegar-as-caixinhas-smart-do-google-no-brasil/",
   "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
   "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
-  "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/"
+  "https://canaltech.com.br/mercado/por-que-o-whatsapp-pode-protagonizar-a-proxima-transformacao-do-varejo-brasileiro/",
+  "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/ia-ja-substituiu-trabalhadores-em-quase-metade-das-pequenas-e-medias-empresas-brasileiras/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -329,7 +330,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Investidor da Anthropic alerta: labs correm para abismo",
   "Transforme FOTOS em planilhas prontas",
   "Megaprojetos de data center para IA travam por licenciamento; MP investiga 5",
   "Pre\u00e7os de computadores disparam 13% na zona do euro com boom de IA",
@@ -358,9 +358,10 @@
   "Google exibe an\u00fancios em resumos de IA no Brasil",
   "Meta lan\u00e7a Muse Voz com 20 op\u00e7\u00f5es em portugu\u00eas",
   "85% do varejo online vende pelo WhatsApp no Brasil",
-  "Como organizar notas de reuni\u00e3o em tarefas"
+  "Como organizar notas de reuni\u00e3o em tarefas",
+  "Pesquisa G4: 49% das PMEs brasileiras j\u00e1 substitu\u00edram m\u00e3o de obra por IA"
  ],
- "layout": "centro",
+ "layout": "faixa",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

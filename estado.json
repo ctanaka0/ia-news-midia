@@ -147,7 +147,8 @@
   "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
   "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
   "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
-  "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml"
+  "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+  "https://tecnoblog.net/noticias/adobe-cria-botao-para-desligar-toda-a-ia-generativa-do-photoshop/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -341,7 +342,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Recursos do Copilot que voc\u00ea n\u00e3o usa ainda",
   "D\u00edvidas com chips de IA passam de US$ 200 bi, diz FT",
   "OpenAI lan\u00e7a GPT-6.3 Astra, que entende \u00e1udio e v\u00eddeo nativamente",
   "Transforme \u00e1udios de reuni\u00e3o em tarefas claras usando IA",
@@ -370,9 +370,10 @@
   "Justi\u00e7a EUA aprova venda Character.AI por US$ 24,7 mi",
   "Google lan\u00e7a Gemini Titanium: 100 falhas de dia zero em 48h",
   "Crie seu ASSISTENTE de estudos com IA",
-  "C\u00e2mara aprova urg\u00eancia de PL que regula IA no Brasil; relator promete mudan\u00e7as"
+  "C\u00e2mara aprova urg\u00eancia de PL que regula IA no Brasil; relator promete mudan\u00e7as",
+  "Photoshop ganha bot\u00e3o para desligar gera\u00e7\u00e3o de imagens por IA"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

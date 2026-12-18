@@ -146,7 +146,8 @@
   "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/chatgpt-agora-controla-o-computador-entenda-os-riscos-envolvidos/",
   "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
   "https://olhardigital.com.br/2026/12/17/inteligencia-artificial/suas-conversas-com-a-character-ai-podem-ser-vendidas-entenda-o-que-vai-acontecer/",
-  "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/"
+  "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
+  "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -339,7 +340,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Coreia do Norte rouba US$ 3,6 bi em 20 minutos",
   "Recursos do Copilot que voc\u00ea n\u00e3o usa ainda",
   "D\u00edvidas com chips de IA passam de US$ 200 bi, diz FT",
   "OpenAI lan\u00e7a GPT-6.3 Astra, que entende \u00e1udio e v\u00eddeo nativamente",
@@ -368,9 +368,10 @@
   "Claro lan\u00e7a agente Muse que agenda t\u00e9cnico e roaming",
   "Justi\u00e7a EUA aprova venda Character.AI por US$ 24,7 mi",
   "Google lan\u00e7a Gemini Titanium: 100 falhas de dia zero em 48h",
-  "Crie seu ASSISTENTE de estudos com IA"
+  "Crie seu ASSISTENTE de estudos com IA",
+  "C\u00e2mara aprova urg\u00eancia de PL que regula IA no Brasil; relator promete mudan\u00e7as"
  ],
- "layout": "faixa",
+ "layout": "meio",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

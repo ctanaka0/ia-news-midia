@@ -338,7 +338,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "NPUs invadem processadores, webcams e fones de ouvido",
   "Coreia do Norte rouba US$ 3,6 bi em 20 minutos",
   "Recursos do Copilot que voc\u00ea n\u00e3o usa ainda",
   "D\u00edvidas com chips de IA passam de US$ 200 bi, diz FT",
@@ -367,7 +366,8 @@
   "Escreva e-mail para cancelar servi\u00e7o sem multa com IA",
   "Claro lan\u00e7a agente Muse que agenda t\u00e9cnico e roaming",
   "Justi\u00e7a EUA aprova venda Character.AI por US$ 24,7 mi",
-  "Google lan\u00e7a Gemini Titanium: 100 falhas de dia zero em 48h"
+  "Google lan\u00e7a Gemini Titanium: 100 falhas de dia zero em 48h",
+  "Crie seu ASSISTENTE de estudos com IA"
  ],
  "layout": "faixa",
  "paleta": "verde",
@@ -378,6 +378,6 @@
  },
  "voz_i": 0,
  "ferramenta_skills": "Copilot",
- "ferramenta_guia": "ChatGPT",
+ "ferramenta_guia": "Perplexity",
  "paleta_skills": "ciano"
 }

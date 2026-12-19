@@ -151,7 +151,8 @@
   "https://tecnoblog.net/noticias/adobe-cria-botao-para-desligar-toda-a-ia-generativa-do-photoshop/",
   "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
   "https://convergenciadigital.com.br/mercado/startups-brasileiras-de-inteligencia-artificial-captam-r327-bilhoes-em-2026/",
-  "https://canaltech.com.br/seguranca/deepfakes-e-a-crise-da-confianca-digital-por-que-precisamos-repensar-a-autenticacao/"
+  "https://canaltech.com.br/seguranca/deepfakes-e-a-crise-da-confianca-digital-por-que-precisamos-repensar-a-autenticacao/",
+  "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -349,7 +350,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Meta planejou destruir 20 milh\u00f5es de livros para treinar IA",
   "Como escrever e-mail de reclama\u00e7\u00e3o com IA",
   "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
   "C\u00e2mara vota PL 2.338/2023 de IA entre ter\u00e7a (15) e quarta (16)",
@@ -378,9 +378,10 @@
   "Muse no WhatsApp: \u00edcone for\u00e7ado e buscas disparam",
   "Startups de IA captam R$ 3,27 bi e batem recorde",
   "Deepfakes causam preju\u00edzo de US$ 2,19 bi e sobem 308%",
-  "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar"
+  "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar",
+  "IA revoluciona matem\u00e1tica e vira descoberta do ano"
  ],
- "layout": "topo",
+ "layout": "faixa",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

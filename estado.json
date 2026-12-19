@@ -348,7 +348,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Governo investe R$ 120,6 milh\u00f5es em instituto de IA no Recif",
   "Meta planejou destruir 20 milh\u00f5es de livros para treinar IA",
   "Como escrever e-mail de reclama\u00e7\u00e3o com IA",
   "Cade abre processo contra Meta por barrar IAs rivais no WhatsApp",
@@ -377,7 +376,8 @@
   "Monte card\u00e1pio da semana e lista de compras fotografando a geladeira com IA",
   "Muse no WhatsApp: \u00edcone for\u00e7ado e buscas disparam",
   "Startups de IA captam R$ 3,27 bi e batem recorde",
-  "Deepfakes causam preju\u00edzo de US$ 2,19 bi e sobem 308%"
+  "Deepfakes causam preju\u00edzo de US$ 2,19 bi e sobem 308%",
+  "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar"
  ],
  "layout": "topo",
  "paleta": "verde",
@@ -387,7 +387,7 @@
   "destaque": "#f472b6"
  },
  "voz_i": 0,
- "ferramenta_skills": "Copilot",
+ "ferramenta_skills": "ChatGPT",
  "ferramenta_guia": "Perplexity",
- "paleta_skills": "ciano"
+ "paleta_skills": "rosa"
 }

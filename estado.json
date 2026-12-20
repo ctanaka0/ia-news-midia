@@ -153,7 +153,8 @@
   "https://convergenciadigital.com.br/mercado/startups-brasileiras-de-inteligencia-artificial-captam-r327-bilhoes-em-2026/",
   "https://canaltech.com.br/seguranca/deepfakes-e-a-crise-da-confianca-digital-por-que-precisamos-repensar-a-autenticacao/",
   "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-  "https://convergenciadigital.com.br/inovacao/vivo-cria-hub-de-agentes-ia-para-pmes-com-gemini-for-business/"
+  "https://convergenciadigital.com.br/inovacao/vivo-cria-hub-de-agentes-ia-para-pmes-com-gemini-for-business/",
+  "https://tecnoblog.net/noticias/google-paga-valor-bilionario-e-tera-de-oferecer-busca-sem-ia-a-estudantes/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -355,7 +356,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Monte o card\u00e1pio da semana fotografando a geladeira com IA",
   "BTG Pactual libera agentes de IA para consultar finan\u00e7as",
   "IA automatiza ataques hackers e aumenta invas\u00f5es em 50%",
   "Governo facilita compra de IA com preg\u00e3o eletr\u00f4nico",
@@ -384,9 +384,10 @@
   "IA revoluciona matem\u00e1tica e vira descoberta do ano",
   "Vivo lan\u00e7a Hub de Agentes IA para PMEs com Gemini e 5 agentes gr\u00e1tis",
   "Transforme anota\u00e7\u00f5es bagun\u00e7adas de reuni\u00e3o em ata com tarefas usando o Gemini",
-  "Monte o C\u00c9REBRO da sua empresa"
+  "Monte o C\u00c9REBRO da sua empresa",
+  "Google ter\u00e1 de oferecer busca sem IA para estudantes"
  ],
- "layout": "base",
+ "layout": "faixa",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

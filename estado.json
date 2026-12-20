@@ -354,7 +354,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "C\u00e2mara vota PL 2.338/2023 de IA entre ter\u00e7a (15) e quarta (16)",
   "Monte o card\u00e1pio da semana fotografando a geladeira com IA",
   "BTG Pactual libera agentes de IA para consultar finan\u00e7as",
   "IA automatiza ataques hackers e aumenta invas\u00f5es em 50%",
@@ -383,7 +382,8 @@
   "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar",
   "IA revoluciona matem\u00e1tica e vira descoberta do ano",
   "Vivo lan\u00e7a Hub de Agentes IA para PMEs com Gemini e 5 agentes gr\u00e1tis",
-  "Transforme anota\u00e7\u00f5es bagun\u00e7adas de reuni\u00e3o em ata com tarefas usando o Gemini"
+  "Transforme anota\u00e7\u00f5es bagun\u00e7adas de reuni\u00e3o em ata com tarefas usando o Gemini",
+  "Monte o C\u00c9REBRO da sua empresa"
  ],
  "layout": "base",
  "paleta": "verde",
@@ -394,6 +394,6 @@
  },
  "voz_i": 0,
  "ferramenta_skills": "ChatGPT",
- "ferramenta_guia": "Perplexity",
+ "ferramenta_guia": "Copilot",
  "paleta_skills": "rosa"
 }

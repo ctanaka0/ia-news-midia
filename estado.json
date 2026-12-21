@@ -364,7 +364,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Biblioteca Nacional licencia acervo para Abin criar IA brasileira",
   "Gemini chega \u00e0s caixinhas do Google no Brasil e entende portugu\u00eas",
   "Simule sua negocia\u00e7\u00e3o de sal\u00e1rio com IA antes da reuni\u00e3o",
   "Google exibe an\u00fancios em resumos de IA no Brasil",
@@ -393,9 +392,10 @@
   "ChatGPT chega ao Apple Watch e passa a disputar espa\u00e7o com a Siri",
   "Explique sua fatura do cart\u00e3o em 5 pontos com ajuda da IA",
   "IA acelera ciberataques no Brasil e gasto com seguran\u00e7a vai a R$ 30 bi",
-  "OpenAI interrompe experimento ap\u00f3s agentes de IA organizarem casamento coletivo"
+  "OpenAI interrompe experimento ap\u00f3s agentes de IA organizarem casamento coletivo",
+  "Simule entrevista de emprego com o Claude antes de encarar a vaga de verdade"
  ],
- "layout": "base",
+ "layout": "meio",
  "paleta": "verde",
  "ferramenta": "Copilot",
  "reel_estilo": {

@@ -374,7 +374,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Pesquisa G4: 49% das PMEs brasileiras j\u00e1 substitu\u00edram m\u00e3o de obra por IA",
   "ChatGPT agora controla o computador com o Skydive, da OpenAI",
   "Escreva e-mail para cancelar servi\u00e7o sem multa com IA",
   "Claro lan\u00e7a agente Muse que agenda t\u00e9cnico e roaming",
@@ -403,9 +402,10 @@
   "Amazon amplia acesso \u00e0 Alexa+ no Brasil",
   "Como entender contrato de aluguel com IA",
   "Brasil entra em lista de pa\u00edses restritos na importa\u00e7\u00e3o de chips de IA da Nvidia",
-  "ChatGPT copia jogo indie de 5 anos em 20 minutos e dev desiste"
+  "ChatGPT copia jogo indie de 5 anos em 20 minutos e dev desiste",
+  "Planeje a semana de refei\u00e7\u00f5es com or\u00e7amento usando o ChatGPT"
  ],
- "layout": "base",
+ "layout": "centro",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

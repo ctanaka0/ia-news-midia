@@ -162,7 +162,10 @@
   "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
   "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
   "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml",
-  "https://tecnoblog.net/noticias/dev-ameca-deixar-industria-apos-chatgpt-copiar-jogo-indie-em-minutos/"
+  "https://tecnoblog.net/noticias/dev-ameca-deixar-industria-apos-chatgpt-copiar-jogo-indie-em-minutos/",
+  "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
+  "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -375,9 +378,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "ChatGPT agora controla o computador com o Skydive, da OpenAI",
-  "Escreva e-mail para cancelar servi\u00e7o sem multa com IA",
-  "Claro lan\u00e7a agente Muse que agenda t\u00e9cnico e roaming",
   "Justi\u00e7a EUA aprova venda Character.AI por US$ 24,7 mi",
   "Google lan\u00e7a Gemini Titanium: 100 falhas de dia zero em 48h",
   "Crie seu ASSISTENTE de estudos com IA",
@@ -404,7 +404,10 @@
   "Como entender contrato de aluguel com IA",
   "Brasil entra em lista de pa\u00edses restritos na importa\u00e7\u00e3o de chips de IA da Nvidia",
   "ChatGPT copia jogo indie de 5 anos em 20 minutos e dev desiste",
-  "Planeje a semana de refei\u00e7\u00f5es com or\u00e7amento usando o ChatGPT"
+  "Planeje a semana de refei\u00e7\u00f5es com or\u00e7amento usando o ChatGPT",
+  "Agentes da Meta trocam dados e agendam compromissos",
+  "DeepSeek V4.1 Flash invade sistemas em 5 minutos por centavo",
+  "Google admite: resumos do Gemini reduzem cliques em sites"
  ],
  "layout": "centro",
  "paleta": "roxo",

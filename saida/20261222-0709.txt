@@ -1,0 +1,9 @@
+Brasil entra em lista de países restritos na importação de chips de IA da Nvidia
+
+O Brasil foi incluído na lista de países restritos para importação de chips de IA da Nvidia, sendo o único fora da Ásia sem casos documentados de contrabando para a China. A partir de novembro, empresas dos cinco países listados precisam de licença dos EUA para adquirir aceleradores como H100, H200 e Blackwell. A medida visa evitar que a China contorne bloqueios, com a legislação americana aprovada em 21/12 exigindo rastreamento de semicondutores.
+
+Fonte: g1 Tecnologia
+
+#InteligenciaArtificial #Chips #Nvidia #Brasil #Restricoes
+
+https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml

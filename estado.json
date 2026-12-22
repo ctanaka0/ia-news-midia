@@ -160,7 +160,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
   "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/camara-adia-para-2027-votacao-do-pl-da-ia-apos-pressao-de-empresas/",
   "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
-  "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/"
+  "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+  "https://g1.globo.com/tecnologia/noticia/2026/12/22/por-que-brasil-entrou-na-mira-dos-eua-por-importacao-de-chips-de-ia-da-nvidia.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -370,7 +371,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "85% do varejo online vende pelo WhatsApp no Brasil",
   "Como organizar notas de reuni\u00e3o em tarefas",
   "Pesquisa G4: 49% das PMEs brasileiras j\u00e1 substitu\u00edram m\u00e3o de obra por IA",
   "ChatGPT agora controla o computador com o Skydive, da OpenAI",
@@ -399,9 +399,10 @@
   "C\u00e2mara adia para 2027 vota\u00e7\u00e3o do PL da IA",
   "Epic Games pro\u00edbe treinamento de IA com seus jogos",
   "Amazon amplia acesso \u00e0 Alexa+ no Brasil",
-  "Como entender contrato de aluguel com IA"
+  "Como entender contrato de aluguel com IA",
+  "Brasil entra em lista de pa\u00edses restritos na importa\u00e7\u00e3o de chips de IA da Nvidia"
  ],
- "layout": "meio",
+ "layout": "topo",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

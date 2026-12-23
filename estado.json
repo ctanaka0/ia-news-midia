@@ -166,7 +166,8 @@
   "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/",
   "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
   "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/",
-  "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml"
+  "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
+  "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -382,7 +383,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Crie seu ASSISTENTE de estudos com IA",
   "C\u00e2mara aprova urg\u00eancia de PL que regula IA no Brasil; relator promete mudan\u00e7as",
   "Photoshop ganha bot\u00e3o para desligar gera\u00e7\u00e3o de imagens por IA",
   "Monte card\u00e1pio da semana e lista de compras fotografando a geladeira com IA",
@@ -411,9 +411,10 @@
   "DeepSeek V4.1 Flash invade sistemas em 5 minutos por centavo",
   "Google admite: resumos do Gemini reduzem cliques em sites",
   "5 extens\u00f5es que todo usu\u00e1rio do Claude deveria instalar",
-  "Canad\u00e1 pede que popula\u00e7\u00e3o guarde dinheiro em esp\u00e9cie contra ciberataques com IA"
+  "Canad\u00e1 pede que popula\u00e7\u00e3o guarde dinheiro em esp\u00e9cie contra ciberataques com IA",
+  "Brasil tem energia 86,8% limpa para data centers; decreto do Redata atrasa"
  ],
- "layout": "faixa",
+ "layout": "centro",
  "paleta": "roxo",
  "ferramenta": "Copilot",
  "reel_estilo": {

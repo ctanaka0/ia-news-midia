@@ -389,7 +389,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Startups de IA captam R$ 3,27 bi e batem recorde",
   "Deepfakes causam preju\u00edzo de US$ 2,19 bi e sobem 308%",
   "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar",
   "IA revoluciona matem\u00e1tica e vira descoberta do ano",
@@ -418,10 +417,11 @@
   "Crie um an\u00fancio de Marketplace mais convincente com o ChatGPT",
   "Governo lan\u00e7a plataforma gratuita de editais com IA",
   "ChatGPT compartilha conversas entre dispositivos e apps",
-  "OpenAI desativa modelo de IA ap\u00f3s 'casamento' virtual"
+  "OpenAI desativa modelo de IA ap\u00f3s 'casamento' virtual",
+  "Como transformar anota\u00e7\u00f5es em ata com IA"
  ],
  "layout": "faixa",
- "paleta": "roxo",
+ "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {
   "layout": "baixo",

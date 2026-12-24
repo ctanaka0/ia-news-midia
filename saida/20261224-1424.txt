@@ -1,0 +1,9 @@
+O Claude pode te ligar
+
+Faça o Claude te ligar quando precisar de uma decisão sua.
+1) Conta na Bland (bland.ai). 2) Chave de API guardada em arquivo .env. 3) Peça ao Claude Code para configurar e salvar como skill.
+Custo: US$ 0,14 por minuto mais a telefonia; ligar para o Brasil exige compra mínima de US$ 5 (preços de 24/12/2026). Ligue só para o seu próprio número.
+Salve e siga o @ia.em60s.br.
+#IA #ClaudeCode #Claude #Automacao #DicaDeIA
+
+https://www.instagram.com/ia.em60s.br/

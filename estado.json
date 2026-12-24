@@ -170,7 +170,8 @@
   "https://canaltech.com.br/mercado/brasil-tem-energia-que-data-centers-procuram-falta-regra/",
   "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
   "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/chatgpt-compartilha-conversas-entre-dispositivos-e-apps-do-office/",
-  "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml"
+  "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
+  "https://convergenciadigital.com.br/governo/camara-adia-votacao-do-pl-de-ia-para-2027-relator-insiste-na-criacao-de-conselho-de-ia-e-esvazia-a-anpd/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -390,7 +391,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Deepfakes causam preju\u00edzo de US$ 2,19 bi e sobem 308%",
   "5 GPTs que todo usu\u00e1rio do ChatGPT deveria instalar",
   "IA revoluciona matem\u00e1tica e vira descoberta do ano",
   "Vivo lan\u00e7a Hub de Agentes IA para PMEs com Gemini e 5 agentes gr\u00e1tis",
@@ -419,9 +419,10 @@
   "Governo lan\u00e7a plataforma gratuita de editais com IA",
   "ChatGPT compartilha conversas entre dispositivos e apps",
   "OpenAI desativa modelo de IA ap\u00f3s 'casamento' virtual",
-  "Como transformar anota\u00e7\u00f5es em ata com IA"
+  "Como transformar anota\u00e7\u00f5es em ata com IA",
+  "C\u00e2mara adia para 2027 vota\u00e7\u00e3o do PL de IA com conselho que esvazia a ANPD"
  ],
- "layout": "faixa",
+ "layout": "topo",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

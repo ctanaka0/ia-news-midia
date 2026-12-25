@@ -175,7 +175,8 @@
   "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
   "https://g1.globo.com/economia/noticia/2026/12/23/ia-risco-bancos.ghtml",
-  "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/"
+  "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+  "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -401,7 +402,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Google ter\u00e1 de oferecer busca sem IA para estudantes",
   "ChatGPT chega ao Apple Watch e passa a disputar espa\u00e7o com a Siri",
   "Explique sua fatura do cart\u00e3o em 5 pontos com ajuda da IA",
   "IA acelera ciberataques no Brasil e gasto com seguran\u00e7a vai a R$ 30 bi",
@@ -430,9 +430,10 @@
   "Escreva uma reclama\u00e7\u00e3o de produto com defeito usando o ChatGPT",
   "IA reduz contrata\u00e7\u00f5es de jovens na \u00e1rea de tecnologia",
   "IA pode facilitar ataques a bancos, alertam especialistas",
-  "Ar-condicionado com IA supera modelo com Alexa em buscas"
+  "Ar-condicionado com IA supera modelo com Alexa em buscas",
+  "Sam Altman prop\u00f5e ag\u00eancia federal nos EUA em 23/12/2026"
  ],
- "layout": "base",
+ "layout": "faixa",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

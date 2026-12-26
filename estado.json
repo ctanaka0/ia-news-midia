@@ -410,7 +410,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "C\u00e2mara adia para 2027 vota\u00e7\u00e3o do PL da IA",
   "Epic Games pro\u00edbe treinamento de IA com seus jogos",
   "Amazon amplia acesso \u00e0 Alexa+ no Brasil",
   "Como entender contrato de aluguel com IA",
@@ -439,9 +438,10 @@
   "Rob\u00f4s de IA sobrecarregam arquivos e museus",
   "Amazon abre plataforma para assistentes de compras com IA",
   "IA muda hierarquia e amea\u00e7a gerentes intermedi\u00e1rios",
-  "Trump confirma que vai assinar lei que restringe chips de IA \u00e0 China"
+  "Trump confirma que vai assinar lei que restringe chips de IA \u00e0 China",
+  "Monte um card\u00e1pio semanal de refei\u00e7\u00f5es com IA"
  ],
- "layout": "centro",
+ "layout": "topo",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

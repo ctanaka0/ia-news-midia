@@ -179,7 +179,8 @@
   "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
   "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/amazon-abre-caminho-para-assistentes-de-compras-com-ia-apesar-da-ameaca-a-receita-publicitaria.shtml",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/como-a-inteligencia-artificial-esta-transformando-a-hierarquia-das-empresas.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/como-a-inteligencia-artificial-esta-transformando-a-hierarquia-das-empresas.shtml",
+  "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -408,7 +409,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Simule entrevista de emprego com o Claude antes de encarar a vaga de verdade",
   "C\u00e2mara adia para 2027 vota\u00e7\u00e3o do PL da IA",
   "Epic Games pro\u00edbe treinamento de IA com seus jogos",
   "Amazon amplia acesso \u00e0 Alexa+ no Brasil",
@@ -437,9 +437,10 @@
   "Prepare uma negocia\u00e7\u00e3o do seu plano de internet usando o ChatGPT",
   "Rob\u00f4s de IA sobrecarregam arquivos e museus",
   "Amazon abre plataforma para assistentes de compras com IA",
-  "IA muda hierarquia e amea\u00e7a gerentes intermedi\u00e1rios"
+  "IA muda hierarquia e amea\u00e7a gerentes intermedi\u00e1rios",
+  "Trump confirma que vai assinar lei que restringe chips de IA \u00e0 China"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

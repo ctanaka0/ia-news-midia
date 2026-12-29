@@ -191,7 +191,8 @@
   "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
   "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
   "https://canaltech.com.br/games/seus-dados-no-playstation-agora-podem-ajudar-a-sony-a-treinar-modelos-de-ia/",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/teste-revela-risco-de-vazamento-de-dados-no-assistente-de-saude-de-ia-da-amazon.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/teste-revela-risco-de-vazamento-de-dados-no-assistente-de-saude-de-ia-da-amazon.shtml",
+  "https://canaltech.com.br/software/celulares-galaxy-podem-ganhar-recurso-para-provar-se-foto-ou-audio-e-real/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -429,7 +430,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Governo lan\u00e7a plataforma gratuita de editais com IA",
   "ChatGPT compartilha conversas entre dispositivos e apps",
   "OpenAI desativa modelo de IA ap\u00f3s 'casamento' virtual",
   "Como transformar anota\u00e7\u00f5es em ata com IA",
@@ -458,16 +458,17 @@
   "Monte seu card\u00e1pio semanal com IA",
   "Microsoft refaz galeria de fotos do Windows com IA",
   "Sony pode usar dados do PlayStation para treinar IA",
-  "Teste exp\u00f5e falha em assistente de sa\u00fade da Amazon"
+  "Teste exp\u00f5e falha em assistente de sa\u00fade da Amazon",
+  "Samsung testa recurso no Galaxy S26 Ultra para checar fotos e \u00e1udio"
  ],
- "layout": "topo",
+ "layout": "centro",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {
   "layout": "baixo",
   "destaque": "#f472b6"
  },
- "voz_i": 0,
+ "voz_i": 1,
  "ferramenta_skills": "Claude",
  "ferramenta_guia": "Copilot",
  "paleta_skills": "verde"

@@ -1,0 +1,9 @@
+Samsung testa recurso no Galaxy S26 Ultra para checar fotos e áudio
+
+A Samsung está testando, na versão beta da One UI 9.5, um recurso que permite verificar a autenticidade de fotos e gravações de áudio nos celulares Galaxy, como o S26 Ultra. A ferramenta usa Credenciais de Conteúdo com assinatura digital para registrar origem, data, hora e histórico de edições, inclusive de apps como a Galeria e a Adobe. A expectativa é que o recurso chegue ao público com o lançamento do Galaxy S27, previsto para o primeiro trimestre de 2027, ajudando usuários brasileiros a combater deepfakes.
+
+Fonte: Canaltech
+
+#Samsung #Galaxy #Deepfakes #Verificacao #Tecnologia
+
+https://canaltech.com.br/software/celulares-galaxy-podem-ganhar-recurso-para-provar-se-foto-ou-audio-e-real/

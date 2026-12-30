@@ -1,0 +1,9 @@
+Google testa modo offline no Gemini para conversar sem internet
+
+O Google desenvolveu um modo offline para o Gemini, usando o modelo Gemma 4 de 2,6 GB que roda no próprio celular, descoberto pelo Android Authority em 29 de setembro. A ferramenta permite planejar viagens ou consultar informações sem conexão, útil para quem viaja ou tem conexão limitada no Brasil.
+
+Fonte: Canaltech
+
+#Google #Gemini #IAoffline #Android #TechBrasil
+
+https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/

@@ -438,7 +438,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Escreva uma reclama\u00e7\u00e3o de produto com defeito usando o ChatGPT",
   "IA reduz contrata\u00e7\u00f5es de jovens na \u00e1rea de tecnologia",
   "IA pode facilitar ataques a bancos, alertam especialistas",
   "Ar-condicionado com IA supera modelo com Alexa em buscas",
@@ -467,9 +466,10 @@
   "Populariza\u00e7\u00e3o da IA aumenta demanda por processamento",
   "Fone com IA que grava reuni\u00f5es \u00e9 homologado no Brasil",
   "Senadores poder\u00e3o usar cota para contratar servi\u00e7os de IA",
-  "Google testa modo offline no Gemini para conversar sem internet"
+  "Google testa modo offline no Gemini para conversar sem internet",
+  "Redija respostas a reclama\u00e7\u00f5es de clientes com IA"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

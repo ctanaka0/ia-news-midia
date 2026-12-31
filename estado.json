@@ -200,7 +200,10 @@
   "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
   "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
   "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
-  "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/"
+  "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/",
+  "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+  "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml"
  ],
  "offset": 267314418,
  "publicados": [
@@ -446,9 +449,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Rob\u00f4s de IA sobrecarregam arquivos e museus",
-  "Amazon abre plataforma para assistentes de compras com IA",
-  "IA muda hierarquia e amea\u00e7a gerentes intermedi\u00e1rios",
   "Trump confirma que vai assinar lei que restringe chips de IA \u00e0 China",
   "Monte um card\u00e1pio semanal de refei\u00e7\u00f5es com IA",
   "Como tirar o Muse do Instagram e do WhatsApp?",
@@ -475,7 +475,10 @@
   "Hacker invades Google, steals Gemini code",
   "Anthropic says Claude also collected phone data",
   "Satya Nadella (Microsoft) questiona se IA melhora a vida das pessoas",
-  "Resuma e-mails longos em t\u00f3picos usando o ChatGPT"
+  "Resuma e-mails longos em t\u00f3picos usando o ChatGPT",
+  "IA em 2026: modelos poderosos e muita pol\u00eamica",
+  "Meta cria Muse, agente de IA que age sozinho",
+  "Big techs devem gastar US$ 1,2 tri em 2027"
  ],
  "layout": "centro",
  "paleta": "ciano",

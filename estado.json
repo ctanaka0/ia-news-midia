@@ -445,7 +445,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Prepare uma negocia\u00e7\u00e3o do seu plano de internet usando o ChatGPT",
   "Rob\u00f4s de IA sobrecarregam arquivos e museus",
   "Amazon abre plataforma para assistentes de compras com IA",
   "IA muda hierarquia e amea\u00e7a gerentes intermedi\u00e1rios",
@@ -474,9 +473,10 @@
   "Meta chief says IA will surpass humans",
   "Hacker invades Google, steals Gemini code",
   "Anthropic says Claude also collected phone data",
-  "Satya Nadella (Microsoft) questiona se IA melhora a vida das pessoas"
+  "Satya Nadella (Microsoft) questiona se IA melhora a vida das pessoas",
+  "Resuma e-mails longos em t\u00f3picos usando o ChatGPT"
  ],
- "layout": "meio",
+ "layout": "centro",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

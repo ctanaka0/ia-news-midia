@@ -204,7 +204,10 @@
   "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
   "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
   "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
-  "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/"
+  "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/",
+  "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+  "https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/",
+  "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -453,9 +456,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Como tirar o Muse do Instagram e do WhatsApp?",
-  "Ataques cibern\u00e9ticos impulsionados por IA",
-  "Banco do Jap\u00e3o: IA pressiona infla\u00e7\u00e3o e juros",
   "Coreia do Sul diz que suposto ataque IA exp\u00f4s 860 mil viajantes",
   "Resuma contratos de aluguel em 5 t\u00f3picos com o ChatGPT",
   "13 lan\u00e7amentos marcantes de IA em 2026",
@@ -482,7 +482,10 @@
   "Meta cria Muse, agente de IA que age sozinho",
   "Big techs devem gastar US$ 1,2 tri em 2027",
   "Muse da Meta pode expor e-mails, agenda e h\u00e1bitos pessoais",
-  "Resuma e-mails longos em t\u00f3picos com IA"
+  "Resuma e-mails longos em t\u00f3picos com IA",
+  "Grok teria sido treinado com IA da Anthropic",
+  "Canaltech faz calculadora de churrasco com o Muse",
+  "Desenvolvedor da Microsoft diz que software j\u00e1 deu"
  ],
  "layout": "base",
  "paleta": "ciano",

@@ -452,7 +452,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Monte um card\u00e1pio semanal de refei\u00e7\u00f5es com IA",
   "Como tirar o Muse do Instagram e do WhatsApp?",
   "Ataques cibern\u00e9ticos impulsionados por IA",
   "Banco do Jap\u00e3o: IA pressiona infla\u00e7\u00e3o e juros",
@@ -481,9 +480,10 @@
   "IA em 2026: modelos poderosos e muita pol\u00eamica",
   "Meta cria Muse, agente de IA que age sozinho",
   "Big techs devem gastar US$ 1,2 tri em 2027",
-  "Muse da Meta pode expor e-mails, agenda e h\u00e1bitos pessoais"
+  "Muse da Meta pode expor e-mails, agenda e h\u00e1bitos pessoais",
+  "Resuma e-mails longos em t\u00f3picos com IA"
  ],
- "layout": "faixa",
+ "layout": "base",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

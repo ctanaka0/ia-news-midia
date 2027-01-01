@@ -1,0 +1,9 @@
+Muse da Meta pode expor e-mails, agenda e hábitos pessoais
+
+Em 11 de dezembro, o Idec alertou sobre o Muse da Meta, que pode ler e-mails, consultar agenda e memorizar hábitos, com autorização padrão que inclui dados de quem nunca usou o serviço. Usuários podem consultar o que o agente armazena e pedir exclusão, e a Meta implementa proteções contra injeção de comandos.
+
+Fonte: Canaltech
+
+#Meta #Muse #Privacidade #IA #Consumidor
+
+https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/

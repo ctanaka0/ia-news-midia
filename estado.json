@@ -203,7 +203,8 @@
   "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/",
   "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
   "https://canaltech.com.br/inteligencia-artificial/motivos-para-usar-muse/",
-  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml"
+  "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
+  "https://canaltech.com.br/apps/muse-da-meta-pode-roubar-seus-dados-como-se-proteger/"
  ],
  "offset": 267314418,
  "publicados": [
@@ -450,7 +451,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Trump confirma que vai assinar lei que restringe chips de IA \u00e0 China",
   "Monte um card\u00e1pio semanal de refei\u00e7\u00f5es com IA",
   "Como tirar o Muse do Instagram e do WhatsApp?",
   "Ataques cibern\u00e9ticos impulsionados por IA",
@@ -479,9 +479,10 @@
   "Resuma e-mails longos em t\u00f3picos usando o ChatGPT",
   "IA em 2026: modelos poderosos e muita pol\u00eamica",
   "Meta cria Muse, agente de IA que age sozinho",
-  "Big techs devem gastar US$ 1,2 tri em 2027"
+  "Big techs devem gastar US$ 1,2 tri em 2027",
+  "Muse da Meta pode expor e-mails, agenda e h\u00e1bitos pessoais"
  ],
- "layout": "centro",
+ "layout": "faixa",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

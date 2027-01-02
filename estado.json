@@ -459,7 +459,6 @@
   "20261123-1902"
  ],
  "titulos": [
-  "Resuma contratos de aluguel em 5 t\u00f3picos com o ChatGPT",
   "13 lan\u00e7amentos marcantes de IA em 2026",
   "Gemini ganha bloqueios contra quebra de criptografia",
   "2027 ser\u00e1 o ano da superintelig\u00eancia?",
@@ -488,9 +487,10 @@
   "Grok teria sido treinado com IA da Anthropic",
   "Canaltech faz calculadora de churrasco com o Muse",
   "Desenvolvedor da Microsoft diz que software j\u00e1 deu",
-  "Meta apresenta Muse, agente de IA no WhatsApp"
+  "Meta apresenta Muse, agente de IA no WhatsApp",
+  "Monte um esqueleto de apresenta\u00e7\u00e3o com IA"
  ],
- "layout": "centro",
+ "layout": "faixa",
  "paleta": "ciano",
  "ferramenta": "Copilot",
  "reel_estilo": {

@@ -1,0 +1,9 @@
+Meta apresenta Muse, agente de IA no WhatsApp
+
+A Meta lançou o Muse, agente de IA que funciona no WhatsApp, usando o modelo Muse Spark e rodando em uma VM segura supervisionada pelo Sentinel. Em três passos no chat, o usuário organiza tarefas, recebe lembretes e encontra ofertas, tudo dentro da conversa que já usa.
+
+Fonte: Canaltech
+
+#Meta #Muse #IA #WhatsApp #Automação
+
+https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/
